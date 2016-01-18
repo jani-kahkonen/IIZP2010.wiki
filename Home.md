@@ -14,7 +14,7 @@ Jokainen opiskelijaryhmä kopio wiki-sivustot omaan github projekti koodi reposi
 | [Aikataulu & resurssointi](projektin-aikataulu-ja-resurssointi) | HessuHopo | | | |
 | [Projektisuunnitelma](projektisuunnitelma) | GaruWeikko, MikkiHiiri | | | |
 | [Viestintäsuunnitelma](viestintasuunnitelma) | | | | |
-| [Projektin riskit](riskihallintasuunnitelma) | | | | |
+| [Projektin riskit](riskienhallintasuunnitelma) | | | | |
 | [Projektisopimus](projektisopimus) | | | | |
 | [Vaatimusmääritelmä](vaatimusmaarittelu) | | | | |
 | [Tekninendokumentaatio](suunnittelu-ja-toteutus) | | | | |
