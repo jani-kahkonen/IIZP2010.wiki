@@ -1,4 +1,4 @@
-### project environment example  2016
+### Project Environment Example  2016
 
 This wiki contains an example of a project space that can be used during the IZP2010-course.
 Each group copies the wiki page into their own github repository.
