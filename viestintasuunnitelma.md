@@ -1,7 +1,7 @@
 Alkuperäinen löytyy täältä! http://homes.jamk.fi/~huojo/opetus/IIZP2010/
 
 
-Tämä on wiki muotoinen viestintäsuunnitelman esimerkki..aaa
+Tämä on wiki muotoinen viestintäsuunnitelman esimerkki...
 
 
 #	Johdanto
