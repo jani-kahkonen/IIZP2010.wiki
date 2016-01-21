@@ -12,7 +12,7 @@ Each group copies the wiki page into their own github repository.
 | [Worktime tracking](tyoajan-seuranta) |  | | | |
 | [Introduction of the team](projektiryhman-esittely) |  | | | |
 | [Timetable & Resources](projektin-aikataulu-ja-resurssointi) |  | | | |
-| [Project plan](projektisuunnitelma) |  | | | |
+| [Project plan](project plan) |  | | | |
 | [Communication plan](viestintasuunnitelma) | | | | |
 | [Risk control plan](riskienhallintasuunnitelma) | | | | |
 | [Project deal](projektisopimus) | | | | |
