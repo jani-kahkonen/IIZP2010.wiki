@@ -51,10 +51,10 @@ Table of contents ?
 
 | Sprint | Start | Finish | | | 
 |:-----:|:-----:|:-----:|:-----:|:-----:|
-| Profiiliasiakastapaamiset | 1.2.2017 | 12.2.2017 |  | P3 |
-| Sidosryhmä tapaaminen | 13.2.2017 | |  | P4 |
-| Esi-katselmointi | 25.2.2017 | |  | P1 |
-| Vaatimusmäärittely luovutetaan | 28.2.2017 | 12.2.2017 |  | P1 |
+| Customer profile meetings | 1.2.2017 | 12.2.2017 |  | P3 |
+| Stakeholder meeting | 13.2.2017 | |  | P4 |
+| Preview | 25.2.2017 | |  | P1 |
+| Present the requirement analysis | 28.2.2017 | 12.2.2017 |  | P1 |
 
 ## Stakeholders and customers for service/software 
 
@@ -64,16 +64,16 @@ https://en.wikipedia.org/wiki/Stakeholder_analysis
 
 Who is interested in the service/software or who has something to say about the development ?
 
-  * Mungo consulting Oy, Palvelun tarjoaja
-  * RahoittajaA, yrityksen osakas, Bankoman Oy, osakkeen omistaja 55 %
-  * RahoittajaB, Yrityksen osakas, Mauri Bosse, omistaa 5 %
-  * TuotantotiimiA, em. yrityksen työntekijät, Kalle, Kille, Pelle ja Pöppö
-  * SuurAsiakasA, NordMan Oy, yritysasiakas
-  * SuurAsiakasB, Bill Cates Ikkunatehdas, yritysasiakas
-  * AsiakasRyhmäX, eläkeläiset
-  * AsiakasRyhmäZ, maastamuuttajat
-  * Bad Man, kiusantekijä
-  * Snake Consulting Oy, kilpailija
+  * Mungo consulting Oy, Service provider
+  * RahoittajaA, Company shareholder, Bankoman Oy, owns 55 %
+  * RahoittajaB, Company shareholder, Mauri Bosse, owns 5 %
+  * TuotantotiimiA, fe. Employees, Kalle, Kille, Pelle ja Pöppö
+  * SuurAsiakasA, NordMan Oy, business customer
+  * SuurAsiakasB, Bill Cates Ikkunatehdas, business customer
+  * AsiakasRyhmäX, Retirees
+  * AsiakasRyhmäZ, Emigrants
+  * Bad Man, Bully
+  * Snake Consulting Oy, Rival
  
 ## Stakeholder map
 
