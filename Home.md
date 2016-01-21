@@ -7,16 +7,16 @@ Jokainen opiskelijaryhmä kopio wiki-sivustot omaan github projekti koodi reposi
 
 | Mitä | Kuka vastaa | Muuta | Huomiota | 
 |:----:|:----:|:-----:|:-----:|:-----:|
-| [Aikataulut](projektin-aikataulu) | HessuHopo | | | |
-| [Projektin tilannekatsaus](projektin-status) | MikkiHiiri | Valmiina  | | |
-| [Tyoajan seuranta](tyoajan-seuranta) | Rambo2 | | | |
-| [Projektiryhmän esittely](projektiryhman-esittely) | GaruWeikko | | | |
-| [Aikataulu & resurssointi](projektin-aikataulu-ja-resurssointi) | HessuHopo | | | |
-| [Projektisuunnitelma](projektisuunnitelma) | GaruWeikko, MikkiHiiri | | | |
-| [Viestintäsuunnitelma](viestintasuunnitelma) | | | | |
-| [Projektin riskit](riskienhallintasuunnitelma) | | | | |
-| [Projektisopimus](projektisopimus) | | | | |
-| [Vaatimusmääritelmä](vaatimusmaarittelu) | | | | |
+| [Timetables](projektin-aikataulu) | HessuHopo | | | |
+| [Project status](projektin-status) | MikkiHiiri | Valmiina  | | |
+| [Worktime tracking](tyoajan-seuranta) | Rambo2 | | | |
+| [Introduction of the team](projektiryhman-esittely) | GaruWeikko | | | |
+| [Timetable & Resources](projektin-aikataulu-ja-resurssointi) | HessuHopo | | | |
+| [Project plan](projektisuunnitelma) | GaruWeikko, MikkiHiiri | | | |
+| [Communication plan](viestintasuunnitelma) | | | | |
+| [Risk control plan](riskienhallintasuunnitelma) | | | | |
+| [Project deal](projektisopimus) | | | | |
+| [Requirement s](vaatimusmaarittelu) | | | | |
 | [Tekninendokumentaatio](suunnittelu-ja-toteutus) | | | | |
 | [Käyttöohjeet & dokumentaatio](installation-guide) | | | | |
 | [Projektin tarkistuslista](https://github.com/JAMK-IT/IIZP2010-system-project/wiki/projektin-tarkistuslista) | | | | |
