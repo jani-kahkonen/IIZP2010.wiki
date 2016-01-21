@@ -19,4 +19,4 @@ Each group copies the wiki page into their own github repository.
 | [Requirement definition](vaatimusmaarittelu) | | | | |
 | [Technical documentation](suunnittelu-ja-toteutus) | | | | |
 | [Instructions & documentation](installation-guide) | | | | |
-| [Projct checklist](https://github.com/JAMK-IT/IIZP2010-system-project/wiki/projektin-tarkistuslista) | | | | |
+| [Project checklist](https://github.com/JAMK-IT/IIZP2010-system-project/wiki/projektin-tarkistuslista) | | | | |
