@@ -1,56 +1,53 @@
-# Dokumentista
+# About this document
 
-Tämä dokumentti on "elävä"-dokumentti, joka päivittyy jatkuvasti. Se on karkea vaatimusmäärittelydokumentin runko, jota voi käyttää projektien vaatimusmäärittelyn pohjana. Rakennetta saa ja pitää muokata! Tavoitteena on luoda dokumentti, joka yhdistää palvelumuotoilun ja ohjelmistosuunnittelun saumattomasti yhteen. Tekijä ei ota mitään vastuuta dokumentin sisällöstä.
-
-tv:NarsuMan
+This document is a "living document", that is constantly updating. It is a rough requirement analysis frame. It's structure can and must be modified! The goal is to create a document, which combines service model and software design.
 
 
+## XXXXXX-service/software requirement analysis
 
-## XXXXXX-palvelun/ohjelmiston vaatimusmäärittely
+Document version 1.0
 
-Dokumentin versionumero X.Y
+### Classification of material
 
-### Materiaalin luokittelu
+Private/Public
 
-Salattu/Julkinen
+### Permissions
 
-### Oikeudet
-
-Kuka omistaa dokumentin?
+Who owns the document?
 
 
 
-## Sisältö
+## Content
 
-Sisällysluettelo ?
+Table of contents ?
 
 
-## Johdatus
+## Introduction
 
-  * Mikä on tämän dokumentin tehtävä? 
-  * Mihin se liittyy ? 
-  * Tärkeätä tietää
-  * Oleellista lukijalle ?
+  * What is the purpose of this document? 
+  * What is it about ? 
+  * Important to know
+  * Essential to the reader ?
 
-### Lyhyt tuote/palvelukuvaus/asiakastarina
+### Short product/service description
 
-  * Mitä määritetyltä palvelulta odotetaan? lyhyesti
-  * Asiakastarina
+  * What is expected of this product/service? In short
+  * Customer stories
 
-### Tilaaja
+### Client
 
-  * Kuka on tilaaja, yhteistiedot ?
-  * Jos tiedot on projektisuunnitelmassa, niin linkit tänne!
+  * Who's the client, contact information ?
+  * If the information is in the project plan, link here!
 
-### Toimittaja
+### Supplier
 
-  * Kuka on toimittaja, yhteistiedot ?
-  * Jos tiedot on projektisuunnitelmassa, niin linkit tänne!
+  * Who is the supplier, contact information ?
+  * If the information is in the project plan, link here!
 
-### Aikataulu
+### Timetable
 
-  * Mitä alustavasti tullaan tekemään ja milloin ?
-  * Kannattaa viedä osaksi projektisuunnitelmaa ?
+  * What are we initially going to do and when ?
+  * Would be good if this was part of the project plan ?
 
 | Etappi | Alkaa | Loppuu | | | 
 |:-----:|:-----:|:-----:|:-----:|:-----:|
