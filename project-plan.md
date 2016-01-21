@@ -17,3 +17,6 @@
 +<A Vision of the becomming state> / < What is the developed end result (concrete)?> / < What are the preliminary results?>
 +<To whom is the result being developed for?>
 +”The task of the group is to keep different parties in the loop. After each phase, a report is made which is used to inform the leading parties on the team's progress.”
+
+KÄÄNNETTÄVÄT TEKSTIT TÄÄLLÄ:
+https://github.com/JAMK-IT/TT0S0100-software-desing-and-testing/blob/master/projektisuunnitelman-pohja.md
