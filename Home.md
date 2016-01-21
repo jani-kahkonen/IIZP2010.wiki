@@ -5,18 +5,18 @@ Jokainen opiskelijaryhmä kopio wiki-sivustot omaan github projekti koodi reposi
 
 ![](https://dl.dropboxusercontent.com/u/14115930/focus-productline.png)
 
-| Mitä | Kuka vastaa | Muuta | Huomiota | 
+| What | Responsible | Else | Notes | 
 |:----:|:----:|:-----:|:-----:|:-----:|
-| [Timetables](projektin-aikataulu) | HessuHopo | | | |
-| [Project status](projektin-status) | MikkiHiiri | Valmiina  | | |
-| [Worktime tracking](tyoajan-seuranta) | Rambo2 | | | |
-| [Introduction of the team](projektiryhman-esittely) | GaruWeikko | | | |
-| [Timetable & Resources](projektin-aikataulu-ja-resurssointi) | HessuHopo | | | |
-| [Project plan](projektisuunnitelma) | GaruWeikko, MikkiHiiri | | | |
+| [Timetables](projektin-aikataulu) |  | | | |
+| [Project status](projektin-status) |  | | | |
+| [Worktime tracking](tyoajan-seuranta) |  | | | |
+| [Introduction of the team](projektiryhman-esittely) |  | | | |
+| [Timetable & Resources](projektin-aikataulu-ja-resurssointi) |  | | | |
+| [Project plan](projektisuunnitelma) |  | | | |
 | [Communication plan](viestintasuunnitelma) | | | | |
 | [Risk control plan](riskienhallintasuunnitelma) | | | | |
 | [Project deal](projektisopimus) | | | | |
-| [Requirement s](vaatimusmaarittelu) | | | | |
-| [Tekninendokumentaatio](suunnittelu-ja-toteutus) | | | | |
-| [Käyttöohjeet & dokumentaatio](installation-guide) | | | | |
-| [Projektin tarkistuslista](https://github.com/JAMK-IT/IIZP2010-system-project/wiki/projektin-tarkistuslista) | | | | |
+| [Requirement definition](vaatimusmaarittelu) | | | | |
+| [Technical documentation](suunnittelu-ja-toteutus) | | | | |
+| [Instructions & documentation](installation-guide) | | | | |
+| [Projct checklist](https://github.com/JAMK-IT/IIZP2010-system-project/wiki/projektin-tarkistuslista) | | | | |
