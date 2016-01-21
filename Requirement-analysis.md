@@ -49,20 +49,20 @@ Table of contents ?
   * What are we initially going to do and when ?
   * Would be good if this was part of the project plan ?
 
-| Etappi | Alkaa | Loppuu | | | 
+| Sprint | Start | Finish | | | 
 |:-----:|:-----:|:-----:|:-----:|:-----:|
 | Profiiliasiakastapaamiset | 1.2.2017 | 12.2.2017 |  | P3 |
 | Sidosryhmä tapaaminen | 13.2.2017 | |  | P4 |
 | Esi-katselmointi | 25.2.2017 | |  | P1 |
 | Vaatimusmäärittely luovutetaan | 28.2.2017 | 12.2.2017 |  | P1 |
 
-## Palvelun/ohjelmiston sidosryhmät ja asiakkaat (Service and customers) 
+## Stakeholders and customers for service/software 
 
-### Sidosryhmät (Stakeholders)
+### Stakeholders
 
 https://en.wikipedia.org/wiki/Stakeholder_analysis
 
-Kuka on kiinnostunut tuotteesta tai kenellä on sanansa sanottavana liittyen tuotteen kehittämiseen ?
+Who is interested in the service/software or who has something to say about the development ?
 
   * Mungo consulting Oy, Palvelun tarjoaja
   * RahoittajaA, yrityksen osakas, Bankoman Oy, osakkeen omistaja 55 %
@@ -75,14 +75,14 @@ Kuka on kiinnostunut tuotteesta tai kenellä on sanansa sanottavana liittyen tuo
   * Bad Man, kiusantekijä
   * Snake Consulting Oy, kilpailija
  
-## Sidosryhmäkartta (Stakeholder map)
+## Stakeholder map
 
 ![](https://www.lucidchart.com/publicSegments/view/afbaa205-0924-40f8-a0a1-96e281aafcf5/image.png)
 
-  * [Mikä ihmeen sidosryhmä?](https://fi.wikipedia.org/wiki/Sidosryhm%C3%A4)
+  * [What are the stakeholders?](https://fi.wikipedia.org/wiki/Sidosryhm%C3%A4)
 
 
-## Yleinen palvelun asiakaspolku (General Customer Journey)
+## General Customer Journey
 
 ![](https://camo.githubusercontent.com/1429ec848bc406a1bc7f38874188e4af03d3ee46/68747470733a2f2f7777772e64726f70626f782e636f6d2f732f6c6f7076357a6a6a337076676261392f757365725f6a6f75726e6579732d30322e706e673f646c3d31)
 
