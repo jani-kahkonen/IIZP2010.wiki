@@ -22,7 +22,7 @@ The crucial content is defined in this project; project task relates to the desc
 
 1.3 Defining and interfaces
 
-Project task is elaborated by leaving out non-crucial parts from the system or the project at hand. External limiting factors that interrupt the workflow should also be defined separately. Sets of excercises that are at some point added, but will not be completed during this project, will also be elaborated here. These kinds of tasks could typically be for example, building a user environment and user education. Other exculsions could be for example the lanquage used in the UI. Note: The project completed during this "project period" should not interfere with the timetables of the client's other projects. 
+The project task is elaborated by leaving out non-crucial parts from the system or the project at hand. External limiting factors that interrupt the workflow should also be defined separately. Sets of excercises that are at some point added, but will not be completed during this project, will also be elaborated here. These kinds of tasks could typically be for example, building a user environment and user education. Other exculsions could be for example the lanquage used in the UI. Note: The project completed during this "project period" should not interfere with the timetables of the client's other projects. 
 
 
 1.4 Rights
