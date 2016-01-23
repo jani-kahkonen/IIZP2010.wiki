@@ -79,7 +79,7 @@ Who is interested in the service/software or who has something to say about the 
 
 ![](https://www.lucidchart.com/publicSegments/view/afbaa205-0924-40f8-a0a1-96e281aafcf5/image.png)
 
-  * [What are the stakeholders?](https://fi.wikipedia.org/wiki/Sidosryhm%C3%A4)
+  * [Who are the stakeholders?](https://fi.wikipedia.org/wiki/Sidosryhm%C3%A4)
 
 
 ## General Customer Journey
@@ -185,135 +185,133 @@ Different sections of the software ?
    * Identify the risks about the service/sofware.
    * [Risk management](https://fi.wikipedia.org/wiki/Riskienhallinta)
 
-| Vaatimus ID | Kuvaus | Tyyppi | Osa-alue | Vastuullinen | Prioriteetti | 
+| Requirement ID | Description | Type | Section | Responsible | Priority | 
 |:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|
-|RISK001| Käyttäjämäärän äkillinen lisääntyminen, esim poikkeustilanteen aikana | - | P1 |
-|RISK002| Palvelun käytettävyys heikkenee kovan kuormituksen aikana | Toiminnnallinen |  | P5 |
-|RISK003| Heikon verkkoyhteyden vaikutus palvelun käyttöön | Toiminnnallinen | - | P3 |
+|RISK001| Sudden increase in users, for example during an exception | - | P1 |
+|RISK002| The usability of the service is low during heavy traffic | Functional |  | P5 |
+|RISK003| The usability of the service with a slow net connection | Functional | - | P3 |
 
-  * Miten taulukoita luetaan: P1 = Erittäin tärkeä, P3 = Oleellinen, P5 = Triviaali
+  * How to read the chart: P1 = Very important, P3 = Essential, P5 = Trivial
 
-## Yleiset vaatimukset (Functional Requirements)
+## Functional Requirements
 
-  * Tässä osiossa voidaan nostaa esiin huomioitavia tärkeitä vaatimuksia, jotka on hyvä pitää mielessä!
+  * In this section we can bring up important requirements, which are good to keep in mind!
 
-| Vaatimus ID | Kuvaus | Tyyppi | Osa-alue | Vastuullinen | Prioriteetti | 
+| Requirement ID | Description | Type | Section | Responsible | Priority | 
 |:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|
-|YVA0001| Palvelun täytyy toimia Android versiosssa 4.x alkaen | Tekninen | "ASAP"-tuotantotiimi | P1 |
-|YVA0002| Palvelun täytyy toimia Windows Phonessa | totetutus |  "ASAP"-tuotantotiimi | P2 |
-|YVA0003| Palvelun täytyy toimia Windows 95:ssa, koska johtajalla on moinen koneessaan! | totetuts |  "ASAP"-tuotantotiimi | P5 |
+|YVA0001| The service has to work on Android from version 4.x | Technical | "ASAP"-production team | P1 |
+|YVA0002| The service has to work on Windows Phone | Execution |  "ASAP"-production team | P2 |
+|YVA0003| The service has to work on Windows 95, because the boss has it installed! | Execution |  "ASAP"-production team | P5 |
 
-## Tunnistetut toiminnnalliset vaatimukset (Functional Requirements)
+  * How to read the chart: P1 = Very important, P3 = Essential, P5 = Trivial
 
-| Vaatimus ID | Kuvaus | Tyyppi | Osa-alue | Vastuullinen | Prioriteetti | 
+## Identified Functional Requirements
+
+| Requirement ID | Description | Type | Section | Responsible | Priority | 
 |:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|
-|VAT0001|  | Toiminnnallinen | "ASAP"-tuotantotiimi | P1 |
-|VAT0002| Käyttäjä voi tarvittaessa vaihtaa salasanansa | Toiminnnallinen |  "ASAP"-tuotantotiimi | P5 |
-|VAT0003| Salasanan vaihdon jälkeen ei käyttäjän tarvitse kirjautua uudestaan | Toiminnnallinen |  "ASAP"-tuotantotiimi | P3 |
+|VAT0001|  | Functional | "ASAP"-production team | P1 |
+|VAT0002| User can change the password when needed | Functional |  "ASAP"-production team | P5 |
+|VAT0003| After changing the password the user doesn't have to log in again | Functional |  "ASAP"-production team | P3 |
 
-  * Miten taulukoita luetaan: P1 = Erittäin tärkeä, P3 = Oleellinen, P5 = Triviaali
+  * How to read the chart: P1 = Very important, P3 = Essential, P5 = Trivial
 
 
-## Tunnistetut laadulliset /ei-toiminnalliset vaatimukset (Non-Functional Requirements)
+## Identified Quality/Non-Functional Requirements
 
-  * [Esimerkkejä tietoturvavaatimuksista](https://confluence.csc.fi/display/oppija/10.+Tietoturvavaatimukset)
+  * [Examples of information security requirements](https://confluence.csc.fi/display/oppija/10.+Tietoturvavaatimukset)
 
-| Vaatimus ID | Kuvaus | Tyyppi | Osa-alue | Vastuullinen | Prioriteetti | 
+| Requirement ID | Description | Type | Section | Responsible | Priority | 
 |:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|
-|VAL0201| Palvelun pitää skaalatua hetkellisesti 1000 käyttäjälle | Skaalautuvuus | "ASAP"-tuotantotiimi | P1 |
-|VAL0202| Palvelun saatavuus on oltava 99.1 % | Stabiilisuus |  "ASAP"-tuotantotiimi | P5 |
-|VAL0203| Käyttäjän tiedot on salattavat | Tietoturva |  "ASAP"-tuotantotiimi | P3 |
+|VAL0201| The service has to scale for 1000 users for a moment | Scaling | "ASAP"-production team | P1 |
+|VAL0202| The service availability has to be 99.1 % | Stability |  "ASAP"-production team | P5 |
+|VAL0203| User information is decrypted | Information Security |  "ASAP"-production team | P3 |
 
-  * Miten taulukoita luetaan: P1 = Erittäin tärkeä, P3 = Oleellinen, P5 = Triviaali
+  * How to read the chart: P1 = Very important, P3 = Essential, P5 = Trivial
 
-### Käytettävyys
+### Usability
 
-  * Mitä on otettava huomioon ?
-  * Asiakkaan toiveet ?
-  * Teknologiset osa-alueet/asiat, jotka vaikuttavat käytettävyyteen?
+  * What must be taken into account ?
+  * Customer wishes ?
+  * Technological domains/things, that affect usability?
 
-# Käyttöliittymä prototyyppi
-
-
-### Prototyypin esittely
-
-   * Linkit prototyyppi ympäristöön
-   * Tarvittavat tiedot prototyypin tarkasteluun
+# User interface prototype
 
 
-## Palvelun/ohjelmiston arkkitehtuuri
+### Prototype introduction
 
-  * Tämä osio voidaan sisällyttää osaksi teknistä suunnittelua. 
-  * Vaatimusmäärittelyssä voi kuitenkin olla  hyvä tarvittaessa kuvata yleistä totetutusta ja siihen liittyviä ongelmakohtia
+   * Links to the prototype environment
+   * Information needed for the examination of the prototype
+
+
+## Service/software architecture
+
+  * This section can be included as a part of the technical plans. 
+  * It's still good to describe the overall production and it's problems in the requirement analysis.
   
 
 ![](https://camo.githubusercontent.com/5c169deb4debb278bb6219208f577843075ddab3/68747470733a2f2f7777772e64726f70626f782e636f6d2f732f6179707170797376726831316133312f636f6e747269626f6172642d6172636869746563747572652e706e673f646c3d31)
 
-   * [Esimerkki elävästä elämästä](https://confluence.csc.fi/display/OPHPALV/Koodistopalvelun+tekninen+dokumentaatio)
+   * [Real life example](https://confluence.csc.fi/display/OPHPALV/Koodistopalvelun+tekninen+dokumentaatio)
 
 
 
 
-### Luokkaehdokkaat (Class proposal)
+### Class Proposal
 
-  * Yleensä osa tarkempaa suunnittelua
-  * Voidaan viitata linkeillä...
+  * Usually part of a more detailed planning
+  * Can be referred with links
 
-  * Tunnistetut luokkaehdokkaat
+  * Identified class proposals
 
 ![](https://www.lucidchart.com/publicSegments/view/16b2b5a7-f349-48bf-8efb-594521131e09/image.png)
 
-### Luokkamalli (Class Diagram)
+### Class Diagram
 
-  * Ainoastaan karkea kuvaus tarpeen ?
+  * Only a rough description necessary ?
 
 ![](https://www.lucidchart.com/publicSegments/view/c680dd6c-6e68-43b7-bf6c-421bbe21a17c/image.png)
 
-### Toiminta kuvaus (Sequence Diagram)
+### Sequence Diagram
 
-  * Sekvenssikuvalla on aika kätevä esittää muutakin
+  * Sequence diagrams are a good way to show other things as well
 
 ![](https://en.wikipedia.org/wiki/File:CheckEmail.svg)
 
-### Sijoittelunäkymä (Deployment diagram
+### Deployment Diagram
 
-  * Vaatimusmäärittelyssä tämä saattaa olla yksi hyödyllisimpiä UML-kuvauksia ?
-  * Miten ohjelmisto/palvelu tulee karkeasti toimimaan osana vanhaa totetutusta..
-  * Miten olemassa oleva järjestelmä tulee karkeasti toimimaan
+  * Could be one of the most useful UML-descriptions in the requirement analysis ?
+  * How will the service/software work as part of the old implementation?
+  * How will the existing system work?
 
 ![](https://www.lucidchart.com/publicSegments/view/6f727a36-f880-4dca-b5ac-133f6f860697/image.png)
 
 
-## Riskiperustainen esi-testaussuunnitelma
+## Risk-based pretesting plan 
 
-### Tunnistetut riskit ja testikohtee
+### Identified risks and test targets
 
-  * Riski -> Testaustarve
-  * Vaatimus -> Testaustarve
-
-
-##  Julkaisusuunnitelma ja priorisointi
-
-Julkaisujärjestys ei aina ole lineaarinen. [Ks. Kriittinen polku](https://fi.wikipedia.org/wiki/Kriittinen_polku)
-Joskus se saattaa tuntua siltä: [Release Plan](https://wiki.documentfoundation.org/ReleasePlan)
+  * Risk -> Testing need
+  * Requirement -> Testing need
 
 
-Toiminnallisuudet ja toteuttamisjärjestys
+##  Publishing plan and prioritizing
 
-  * Ominaisuus 1 - Maaliskuu 2019
-  * Ominaisuus 3 - Huhtikuu 2019
-  * Ominaisuus 5 - Toukokuu 2019
-  * Ominaisuus 2 - Syyskuu 2019
+Publishing order isn't always linear. [See Critical path](https://fi.wikipedia.org/wiki/Kriittinen_polku)
+Sometimes it can feel like that: [Release Plan](https://wiki.documentfoundation.org/ReleasePlan)
+
+
+Functions and implementation order
+
+  * Feature 1 - March 2019
+  * Feature 3 - April 2019
+  * Feature 5 - May 2019
+  * Feature 2 - September 2019
   *     
 
 
-### Priorisointi 
+### Prioritizing 
 
-
-  * Miten taulukoita luetaan: P1 = Erittäin tärkeä, P3 = Oleellinen, P5 = Triviaali
-
-
-## Standardit ja lähteet
+## Standards and sources
 
   * ISTQB
   * IPMA
@@ -321,9 +319,9 @@ Toiminnallisuudet ja toteuttamisjärjestys
 
 
 
-# Lähteet
+# Sources
 
-# Lähteitä
+# Sources
 
   * https://fi.wikipedia.org/wiki/Ohjelmiston_vaatimusm%C3%A4%C3%A4rittely
 
