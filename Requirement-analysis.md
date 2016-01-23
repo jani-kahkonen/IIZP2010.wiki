@@ -86,104 +86,104 @@ Who is interested in the service/software or who has something to say about the 
 
 ![](https://camo.githubusercontent.com/1429ec848bc406a1bc7f38874188e4af03d3ee46/68747470733a2f2f7777772e64726f70626f782e636f6d2f732f6c6f7076357a6a6a337076676261392f757365725f6a6f75726e6579732d30322e706e673f646c3d31)
 
-Käydään läpi asiakaspolku, jossa käytetään nimettyjä sidosryhmien edustajia
+Going through the service path with named stakeholder members.
 
 
-  *  [Mikä ihmeen palvelupolku](https://www.google.fi/search?q=palvelupolku&espv=2&biw=1626&bih=843&site=webhp&tbm=isch&tbo=u&source=univ&sa=X&ved=0ahUKEwjU3Kn22pnKAhWDWywKHWrDB-wQsAQIHA)
+  *  [What is a service path?](https://www.google.fi/search?q=palvelupolku&espv=2&biw=1626&bih=843&site=webhp&tbm=isch&tbo=u&source=univ&sa=X&ved=0ahUKEwjU3Kn22pnKAhWDWywKHWrDB-wQsAQIHA)
 
-## Asiakasprofiilit (Customer Profiles)
+## Customer Profiles
 
-  * Asiakas 1, Mauno Mainio, 67, eläkeläinen, Vierumäki, kotosin Pohjois-Savosta (Matematiikan opettaja)
-  * Asiakas 2, Riku Rikas, 30, IT Yrittäjä, asuinpaikka tuntematon, kotoisin nomands land 
-  * Asiakas 3, Siiri Koikkalainen 99, suurmummo, Hankasalmi, (Sokea)
-  * Asiakas 4, John Rambu, 55, tuntematon, Helsinki, (Bad Man)
-  * Asiakas 5, 
-  * Asiakas 6
+  * Customer 1, Mauno Mainio, 67, retiree, Vierumäki, from Northern-Savo (Math teacher)
+  * Customer 2, Riku Rikas, 30, IT Entrepreneur, unknown, from nomands land 
+  * Customer 3, Siiri Koikkalainen 99, great-grandmother, Hankasalmi, (Blind)
+  * Customer 4, John Rambu, 55, unknown, Helsinki, (Bad Man)
+  * Customer 5, 
+  * Customer 6
 
-## Asiakaspolku(Customer Journey Maps)
+## Customer Journey Maps
 
-  * Tarkennetaan kuvausta  ?
+  * Expand description  ?
 
-## Palvelun osa-aluejako (Service Domain areas)
+## Service Domain areas
 
-Millaisiin osa-alueiseiin voidaan ohjelmisto/palvelu voidaan jakaa.
+What type of domains the service/software can be divided to.
 
-Onko olemassa erilaisia tuoteversioita eri ympäristöihin, mitä?
+Is there different versions for different platforms? If so, what?
 
-  * Työpöytäversio ?
-  * Mobiiliversio ?
-  * Kenttäversio  
+  * Desktop version ?
+  * Mobile version ?
+  * Field version ?  
 
-ohjelmiston osa-alueita/lohkoja?
+Different sections of the software ?
 
-  * Hallintapaneeli ?
-  * Tietokanta-palvelut ?
-  * Käyttöliittymät ?
-  * Autentikointi ?
-  * Laskutus ?
+  * Control panel ?
+  * Database-services ?
+  * User interface ?
+  * Authentication ?
+  * Billing ?
 
-## Tärkeimmät piirteet/ominaisuudet (Features)
+## The most important features
 
-  * Kirjataan tärkeimmät ominaisuudet
-  * Mitä ovat oleelliset ominaiduudet ?
-  * [Tsekkaa MVP - Minimum Viable Product Features](https://en.wikipedia.org/wiki/Minimum_viable_product)
+  * List of the main features
+  * What are the core features ?
+  * [Check MVP - Minimum Viable Product Features](https://en.wikipedia.org/wiki/Minimum_viable_product)
 
-### Ominaisuus 1
+### Feature 1
 
-  * Kuvaus
-  * Ominaisuuteen liittyvät vaatimukset ?
-  * UI-Näkymä ?
-  * Testauksessa huomioitavaa
+  * Description
+  * Requirements for this feature ?
+  * User interface view ?
+  * Note in testing
 
-### Ominaisuus 2
+### Feature 2
 
-  * Kuvaus
-  * Ominaisuuteen liittyvät vaatimukset ?
-  * UI-Näkymä ?
-  * Testauksessa huomioitavaa
+  * Description
+  * Requirements for this feature ?
+  * UI view ?
+  * Note in testing
 
-### Ominaisuus 3
+### Feature 3
 
-  * Kuvaus
-  * Ominaisuuteen liittyvät vaatimukset ?
-  * UI-Näkymä ?
-  * Prototyyppi näkymä?
-  * Testauksessa huomioitavaa
+  * Description
+  * Requirements for this feature ?
+  * UI view ?
+  * Prototype view ?
+  * Note in testing
 
-### Ominaisuus 4
+### Feature 4
 
-  * Kuvaus
-  * Ominaisuuteen liittyvät vaatimukset ?
-  * UI-Näkymä ?
-  * Prototyyppi näkymä?
-  * Testauksessa huomioitavaa
+  * Description
+  * Requirements for this feature ?
+  * UI view ?
+  * Prototype view ?
+  * Note in testing
 
-## Käyttötapaukset
+## Use cases
 
-### Tärkeimmät käyttötapaukset kuvana
+### The most important use cases in a picture
 
 ![](https://www.lucidchart.com/publicSegments/view/6994e113-aa9d-4eeb-ab5d-edc605b604ef/image.png)
 
-### Käyttötapaus 1
+### Use case 1
 
-   * [Rekisteröityminen](https://github.com/JAMK-IT/TT0S0100-software-desing-and-testing/blob/master/kayttotapauskuvauksen-pohja.md)
+   * [Registeration](https://github.com/JAMK-IT/TT0S0100-software-desing-and-testing/blob/master/kayttotapauskuvauksen-pohja.md)
 
-### Käyttötapaus 2
+### Use case 2
 
-   * [Salasanan vaihto](https://github.com/JAMK-IT/TT0S0100-software-desing-and-testing/blob/master/kayttotapauskuvauksen-pohja.md)
+   * [Changing password](https://github.com/JAMK-IT/TT0S0100-software-desing-and-testing/blob/master/kayttotapauskuvauksen-pohja.md)
 
-### Käyttötapaus 3
+### Use case 3
 
-   * [Esimerkki4](https://github.com/JAMK-IT/TT0S0100-software-desing-and-testing/blob/master/kayttotapauskuvauksen-pohja.md)
+   * [Example 3](https://github.com/JAMK-IT/TT0S0100-software-desing-and-testing/blob/master/kayttotapauskuvauksen-pohja.md)
 
-### Käyttötapaus 4
+### Use case 4
 
-   * [Esimerkki4](https://github.com/JAMK-IT/TT0S0100-software-desing-and-testing/blob/master/kayttotapauskuvauksen-pohja.md)
+   * [Example 4](https://github.com/JAMK-IT/TT0S0100-software-desing-and-testing/blob/master/kayttotapauskuvauksen-pohja.md)
 
-## Riskit  (Risks)
+## Risks
 
-   * Tunnistetaan ohjelmistoon/palveluun liittyviä riskejä..
-   * [Riskienhallinta](https://fi.wikipedia.org/wiki/Riskienhallinta)
+   * Identify the risks about the service/sofware.
+   * [Risk management](https://fi.wikipedia.org/wiki/Riskienhallinta)
 
 | Vaatimus ID | Kuvaus | Tyyppi | Osa-alue | Vastuullinen | Prioriteetti | 
 |:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|
