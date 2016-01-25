@@ -2,12 +2,12 @@
 
 | Name | Date | Time | Assignments |
 |:----:|:----:|:----:|:----:|
-| HessuHopo | 1.1.2016 | 3 h | templaattin sivujen käpistelylä |
-| HessuHopo | 2.1.2016 | 3 h | Projektisuunnitelman tekoa |
-| HessuHopo | 3.1.2016 | 3 h | templaattin sivujen käpistelylä |
-| HessuHopo | 4.1.2016 | 3 h | Projektisuunnitelman tekoa |
-| HessuHopo | 5.1.2016 | 3 h | templaattin sivujen käpistelylä |
-| Total hours | =  | 15/90 h | Arvioitu kokonaistyöaika 90 h |
+| Harri | 21.1.2016 | 2,5 h | Translating requirement analysis |
+|  | 2.1.2016 | 3 h | Projektisuunnitelman tekoa |
+|  | 3.1.2016 | 3 h | templaattin sivujen käpistelylä |
+|  | 4.1.2016 | 3 h | Projektisuunnitelman tekoa |
+|  | 5.1.2016 | 3 h | templaattin sivujen käpistelylä |
+| Total hours | =  | 15/90 h | Approximate total time 90 h |
 
 ## Jani Kähkönen
 
@@ -18,7 +18,7 @@
 | JopoMan | 3.1.2016 | 1 h | templaattin sivujen käpistelylä |
 | JopoMan | 4.1.2016 | 3 h | JQuery harjoittelua |
 | JopoMan | 5.1.2016 | 3 h | MySQL JQuery db integration |
-| Total hours | =  | 13/90 h | Arvioitu kokonaistyöaika 90 h |
+| Total hours | =  | 13/90 h | Approximate total time 90 h |
 
 ## Mikko Tella
 
@@ -29,7 +29,7 @@
 | JopoMan | 3.1.2016 | 1 h | templaattin sivujen käpistelylä |
 | JopoMan | 4.1.2016 | 3 h | JQuery harjoittelua |
 | JopoMan | 5.1.2016 | 3 h | MySQL JQuery db integration |
-| Total hours | =  | 13/90 h | Arvioitu kokonaistyöaika 90 h |
+| Total hours | =  | 13/90 h | Approximate total time 90 h |
 
 ## Simo Salonen
 
@@ -40,7 +40,7 @@
 | JopoMan | 3.1.2016 | 1 h | templaattin sivujen käpistelylä |
 | JopoMan | 4.1.2016 | 3 h | JQuery harjoittelua |
 | JopoMan | 5.1.2016 | 3 h | MySQL JQuery db integration |
-| Total hours | =  | 13/90 h | Arvioitu kokonaistyöaika 90 h |
+| Total hours | =  | 13/90 h | Approximate total time 90 h |
 
 ## Toni Pajukanta
 
@@ -51,6 +51,6 @@
 | JopoMan | 3.1.2016 | 1 h | templaattin sivujen käpistelylä |
 | JopoMan | 4.1.2016 | 3 h | JQuery harjoittelua |
 | JopoMan | 5.1.2016 | 3 h | MySQL JQuery db integration |
-| Total hours | =  | 13/90 h | Arvioitu kokonaistyöaika 90 h |
+| Total hours | =  | 13/90 h | Approximate total time 90 h |
 
 
