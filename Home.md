@@ -15,7 +15,7 @@ Each group copies the wiki page into their own github repository.
 | [Project plan](project plan) |  | | | |
 | [Communication plan](viestintasuunnitelma) | | | | |
 | [Risk control plan](riskienhallintasuunnitelma) | | | | |
-| [Project deal](projektisopimus) | | | | |
+| [Project contract](projektisopimus) | | | | |
 | [Requirement definition](vaatimusmaarittelu) | | | | |
 | [Technical documentation](suunnittelu-ja-toteutus) | | | | |
 | [Instructions & documentation](installation-guide) | | | | |
