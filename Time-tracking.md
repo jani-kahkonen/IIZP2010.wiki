@@ -35,7 +35,7 @@
 
 | Name | Date | Time | Assignments |
 |:----:|:----:|:----:|:----:|
-| Simo | 1.1.2016 | 3 h | templaattin sivujen käpistelylä |
+| Simo | 20.1.2016 | 1 h | translated quality assurance. |
 |  |  |  |  |
 |  |  |  |  |
 |  |  |  |  |
