@@ -24,7 +24,7 @@
 
 | Name | Date | Time | Assignments |
 |:----:|:----:|:----:|:----:|
-| Mikko | 1.1.2016 | 3 h | templaattin sivujen käpistelylä |
+| Mikko | 25.1.2016 | 3.5 h | Project plan 1 - 2 translated |
 |  |  |  |  |
 |  |  |  |  |
 |  |  |  |  |
