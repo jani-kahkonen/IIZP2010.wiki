@@ -14,7 +14,7 @@ Each group copies the wiki page into their own github repository.
 | [Timetable & Resources](projektin-aikataulu-ja-resurssointi) |  | | | |
 | [Project plan](project plan) |  | | | |
 | [Communication plan](viestintasuunnitelma) | | | | |
-| [Risk control plan](riskienhallintasuunnitelma) | | | | |
+| [Risk management plan](Risk-management-plan) | | | | |
 | [Project contract](projektisopimus) | | | | |
 | [Requirement definition](vaatimusmaarittelu) | | | | |
 | [Technical documentation](suunnittelu-ja-toteutus) | | | | |
