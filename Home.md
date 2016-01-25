@@ -7,9 +7,9 @@ Each group copies the wiki page into their own github repository.
 
 | What | Responsible | Else | Notes | 
 |:----:|:----:|:-----:|:-----:|:-----:|
-| [Timetables](Timetables) | All | | | |
+| [Timetables](Timetables) |  | | | |
 | [Project status](projektin-status) |  | | | |
-| [Time tracking](Time-tracking) |  | | | |
+| [Time tracking](Time-tracking) | All | | | |
 | [Introduction of the team](projektiryhman-esittely) |  | | | |
 | [Timetable & Resources](projektin-aikataulu-ja-resurssointi) |  | | | |
 | [Project plan](Project plan) |  | | | |
