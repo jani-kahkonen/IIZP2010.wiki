@@ -2,18 +2,18 @@
 
 | Name | Date | Time | Assignments |
 |:----:|:----:|:----:|:----:|
-| Harri | 21.1.2016 | 2,5 h | Translating requirement analysis |
+| Harri | 21.1.2016 | 3 h | Translating requirement analysis |
 |  |  |  |  |
 |  |  |  |  |
 |  |  |  |  |
 |  |  |  |  |
-| Total hours | =  | 15/90 h | Approximate total time 90 h |
+| Total hours | =  | 3/90 h | Approximate total time 90 h |
 
 ## Jani Kähkönen
 
 | Name | Date | Time | Assignments |
 |:----:|:----:|:----:|:----:|
-| Jani | 1.1.2016 | 3 h | description of assignment |
+| Jani | 1.1.2016 | 3 h | templaattin sivujen käpistelylä |
 |  |  |  |  |
 |  |  |  |  |
 |  |  |  |  |
