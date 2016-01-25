@@ -105,14 +105,14 @@ List the agreed project workspaces and communication, meetings and communication
 ## 6.1 Delivery of the project
 The projects end product will be also documented at a reasonable level. The final product may include the client deployment training, possibly the installation or introduction to service. If the role of training for the project is substantial (for example, users of the software have not been involved in the project and do not know how the system works) then project plan includes education plan for a customer. if necessary, project plan will also include a plan for installation and deployment.
 
-6.2 Recording, archiving, and preservation time of material produced by the project
+## 6.2 Recording, archiving, and preservation time of material
 “The project teams documentations to IT Institute, will be stored in the Optima." The client must clearly specify the documents that can be leave to the following projects. Typically, the various plans and the final project report are such documents.
 
-6.3 Official closure of the project
+## 6.3 Official closure of the project
 It is important to determine when, where or how the project ends. The project closure can be a certain date, level of readiness, consumed hours, consumed amount of money, when the customer deploy the product, warranty has expired or when the customer accepts the product. "The project will end pp-kk-vvvv, when the project contract is due to expire”
 
-6.4 Closing ceremony
+## 6.4 Closing ceremony
 Project ends by the last common seminar, where participants and date are recorded.
 
-6.5 Project report.
+## 6.5 Project report.
 Project report will be written before the last Executive Committee meeting. Projects complementary plans will be presented in the attachments.
