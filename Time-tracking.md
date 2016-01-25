@@ -46,11 +46,11 @@
 
 | Name | Date | Time | Assignments |
 |:----:|:----:|:----:|:----:|
-| Toni | 1.1.2016 | 3 h | templaattin sivujen käpistelylä |
+| Toni | 25.1.2016 | 2 h 40 mins | Translated 3rd chapter of project plan and risk management plan |
 |  |  |  |  |
 |  |  |  |  |
 |  |  |  |  |
 |  |  |  |  |
-| Total hours | =  | 13/90 h | Approximate total time 90 h |
+| Total hours | =  | 2/90 h | Approximate total time 90 h |
 
 
