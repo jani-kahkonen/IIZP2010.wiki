@@ -18,7 +18,7 @@
 |  |  |  |  |
 |  |  |  |  |
 |  |  |  |  |
-| Total hours | =  | 13/90 h | Approximate total time 90 h |
+| Total hours | =  | 2/90 h | Approximate total time 90 h |
 
 ## Mikko Tella
 
