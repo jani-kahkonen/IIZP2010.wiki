@@ -13,7 +13,7 @@
 
 | Name | Date | Time | Assignments |
 |:----:|:----:|:----:|:----:|
-| Jani | 21.1.2016 | 2 h | Translating, communication plan, project ending |
+| Jani | 21.1.2016 | 2 h | Translated project plan chapters 5 - 6 |
 |  |  |  |  |
 |  |  |  |  |
 |  |  |  |  |
