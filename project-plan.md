@@ -116,3 +116,5 @@ Project ends by the last common seminar, where participants and date are recorde
 
 ## 6.5 Project report.
 Project report will be written before the last Executive Committee meeting. Projects complementary plans will be presented in the attachments.
+
+[Esim](https://confluence.csc.fi/download/attachments/39061136/2014_02_12_+eHops-projektisuunnitelma.doc?version=1&modificationDate=1393499464188)
