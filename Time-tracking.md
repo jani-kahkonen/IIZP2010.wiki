@@ -13,7 +13,7 @@
 
 | Name | Date | Time | Assignments |
 |:----:|:----:|:----:|:----:|
-| Jani | 1.1.2016 | 3 h | templaattin sivujen käpistelylä |
+| Jani | 21.1.2016 | 2 h | Translating, communication plan, project ending |
 |  |  |  |  |
 |  |  |  |  |
 |  |  |  |  |
