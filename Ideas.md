@@ -7,11 +7,12 @@ Pelissä pitäisi olla, avainsanojen (esim. lääkevalmisteen vaikuttava aine) n
 
 Vaikeustasot karkeasti:
 1. Lääkevalmiste, Kaupallinen valmiste, käyttötapa ja lääkelaskut?
-2. Mitä valmisteella hoidetaan ja sivuvaikutukset?
+1. Mitä valmisteella hoidetaan ja sivuvaikutukset?
 
-A. Luetun ymmärtäminen
-B. Kieli (Englanti/Suomi)
-C. Matemaattiset taidot
+Ymmärtäminen
+* Luetun ymmärtäminen
+* Kieli (Englanti/Suomi)
+* Matemaattiset taidot
 
 OHJELMAN OLTAVA PELI EI LOMAKE!!!
 
