@@ -5,6 +5,10 @@
 
 Pelissä pitäisi olla, avainsanojen (esim. lääkevalmisteen vaikuttava aine) nopeaa löytämistä tekstistä, yksinkertaisia lääkelaskuja, kaupallinen valmiste, mihin valmistetta käytetään ja sivuvaikutukset?
 
+OHJELMAN OLTAVA PELI EI LOMAKE!!!
+
+# Ideas
+
 ## Vaikeustasot karkeasti
 1. Lääkevalmiste, Kaupallinen valmiste, käyttötapa ja lääkelaskut?
 2. Mitä valmisteella hoidetaan ja sivuvaikutukset?
@@ -16,10 +20,6 @@ Tyyliin 1. vuoden opiskelijat... 2. vuoden opiskelijat...
 * Luetun ymmärtäminen
 * Kieli (Englanti/Suomi)
 * Matemaattiset taidot
-
-OHJELMAN OLTAVA PELI EI LOMAKE!!!
-
-# Ideas
 
 Esim. Muistipeli mutta huono esimerkki syystä että ei sisällä päättelyä. Muistaminen kuitenkin hyvä ominaisuus. Muistipeli myös helposti randomoitavissa (erilaiset tilanteet pienellä vaivalla)
 
