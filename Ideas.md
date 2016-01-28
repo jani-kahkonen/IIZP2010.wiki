@@ -25,3 +25,5 @@ Esim. Muistipeli mutta huono esimerkki syystä että ei sisällä päättelyä. 
 
 Ideoita peleistä joissa PÄÄTELLÄÄN esim. Nisäkäs -> Kissa -> whiskas pareja...
 Muuta ideointia kysymysten esittämiseen? (Lääkelaskut, Tekstit)
+
+Tehtävänanto ja teema?: https://github.com/JAMK-IT/IIZP2010-system-project/wiki/project-2016
