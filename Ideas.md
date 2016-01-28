@@ -1,7 +1,7 @@
 # Parameters
-Käytettävät ohjelmointikielet: javascript, php, html
-Käytettävät ympäristöt: web (selaimet) laitteet: tietokone, tabletti, puhelin
-Käytettävät lääkkeet: 100 yleisintä lääkettä (antibiootti, kipulääke...)
+Käytettävät ohjelmointikielet: javascript, php, html.
+Käytettävät ympäristöt: web (selaimet) laitteet: tietokone, tabletti, puhelin.
+Käytettävät lääkkeet: 100 yleisintä lääkettä (antibiootti, kipulääke...).
 
 Pelissä pitäisi olla, avainsanojen (esim. lääkevalmisteen vaikuttava aine) nopeaa löytämistä tekstistä, yksinkertaisia lääkelaskuja, kaupallinen valmiste, mihin valmistetta käytetään ja sivuvaikutukset?
 
