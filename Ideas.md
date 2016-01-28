@@ -9,7 +9,7 @@ Pelissä pitäisi olla, avainsanojen (esim. lääkevalmisteen vaikuttava aine) n
 1. Lääkevalmiste, Kaupallinen valmiste, käyttötapa ja lääkelaskut?
 2. Mitä valmisteella hoidetaan ja sivuvaikutukset?
 
-## Ymmärtäminen
+## Ymmärtäminen (toivottavia)
 * Luetun ymmärtäminen
 * Kieli (Englanti/Suomi)
 * Matemaattiset taidot
@@ -19,3 +19,6 @@ OHJELMAN OLTAVA PELI EI LOMAKE!!!
 # Ideas
 
 Esim. Muistipeli mutta huono esimerkki syystä että ei sisällä päättelyä. Muistaminen kuitenkin hyvä ominaisuus. Muistipeli myös helposti randomoitavissa (erilaiset tilanteet pienellä vaivalla)
+
+Ideoita peleistä joissa PÄÄTELLÄÄN esim. Nisäkäs -> Kissa -> whiskas pareja...
+Muuta ideointia kysymysten esittämiseen? (Lääkelaskut, Tekstit)
