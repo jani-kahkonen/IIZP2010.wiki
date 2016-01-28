@@ -5,11 +5,11 @@ Käytettävät lääkkeet: 100 yleisintä lääkettä (antibiootti, kipulääke.
 
 Pelissä pitäisi olla, avainsanojen (esim. lääkevalmisteen vaikuttava aine) nopeaa löytämistä tekstistä, yksinkertaisia lääkelaskuja, kaupallinen valmiste, mihin valmistetta käytetään ja sivuvaikutukset?
 
-Vaikeustasot karkeasti:
+## Vaikeustasot karkeasti
 1. Lääkevalmiste, Kaupallinen valmiste, käyttötapa ja lääkelaskut?
-1. Mitä valmisteella hoidetaan ja sivuvaikutukset?
+2. Mitä valmisteella hoidetaan ja sivuvaikutukset?
 
-Ymmärtäminen
+## Ymmärtäminen
 * Luetun ymmärtäminen
 * Kieli (Englanti/Suomi)
 * Matemaattiset taidot
