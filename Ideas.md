@@ -7,6 +7,8 @@ Pelissä pitäisi olla, avainsanojen (esim. lääkevalmisteen vaikuttava aine) n
 
 OHJELMAN OLTAVA PELI EI LOMAKE!!!
 
+Tehtävänanto ja teema?: https://github.com/JAMK-IT/IIZP2010-system-project/wiki/project-2016
+
 # Ideas
 
 ## Vaikeustasot karkeasti
@@ -25,5 +27,3 @@ Esim. Muistipeli mutta huono esimerkki syystä että ei sisällä päättelyä. 
 
 Ideoita peleistä joissa PÄÄTELLÄÄN esim. Nisäkäs -> Kissa -> whiskas pareja... Rajoitetusta määrästä asioita, jotka ovat arvottu satunnaisesti.
 Muuta ideointia kysymysten esittämiseen? (esim. Lääkelaskut, Tekstit)
-
-Tehtävänanto ja teema?: https://github.com/JAMK-IT/IIZP2010-system-project/wiki/project-2016
