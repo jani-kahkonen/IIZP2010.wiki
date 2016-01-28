@@ -1,0 +1,20 @@
+# Parameters
+Käytettävät ohjelmointikielet: javascript, php, html
+Käytettävät ympäristöt: web (selaimet) laitteet: tietokone, tabletti, puhelin
+Käytettävät lääkkeet: 100 yleisintä lääkettä (antibiootti, kipulääke...)
+
+Pelissä pitäisi olla, avainsanojen (esim. lääkevalmisteen vaikuttava aine) nopeaa löytämistä tekstistä, yksinkertaisia lääkelaskuja, kaupallinen valmiste, mihin valmistetta käytetään ja sivuvaikutukset?
+
+Vaikeustasot karkeasti:
+1. Lääkevalmiste, Kaupallinen valmiste, käyttötapa ja lääkelaskut?
+2. Mitä valmisteella hoidetaan ja sivuvaikutukset?
+
+A. Luetun ymmärtäminen
+B. Kieli (Englanti/Suomi)
+C. Matemaattiset taidot
+
+OHJELMAN OLTAVA PELI EI LOMAKE!!!
+
+# Ideas
+
+Esim. Muistipeli mutta huono esimerkki syystä että ei sisällä päättelyä. Muistaminen kuitenkin hyvä ominaisuus. Muistipeli myös helposti randomoitavissa (erilaiset tilanteet pienellä vaivalla)
