@@ -23,7 +23,7 @@ OHJELMAN OLTAVA PELI EI LOMAKE!!!
 
 Esim. Muistipeli mutta huono esimerkki syystä että ei sisällä päättelyä. Muistaminen kuitenkin hyvä ominaisuus. Muistipeli myös helposti randomoitavissa (erilaiset tilanteet pienellä vaivalla)
 
-Ideoita peleistä joissa PÄÄTELLÄÄN esim. Nisäkäs -> Kissa -> whiskas pareja...
+Ideoita peleistä joissa PÄÄTELLÄÄN esim. Nisäkäs -> Kissa -> whiskas pareja... Rajoitetusta määrästä asioita.
 Muuta ideointia kysymysten esittämiseen? (Lääkelaskut, Tekstit)
 
 Tehtävänanto ja teema?: https://github.com/JAMK-IT/IIZP2010-system-project/wiki/project-2016
