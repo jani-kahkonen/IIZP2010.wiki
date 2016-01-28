@@ -9,6 +9,9 @@ Pelissä pitäisi olla, avainsanojen (esim. lääkevalmisteen vaikuttava aine) n
 1. Lääkevalmiste, Kaupallinen valmiste, käyttötapa ja lääkelaskut?
 2. Mitä valmisteella hoidetaan ja sivuvaikutukset?
 
+toivottavaa ainakin 3 astetta tai jopa 4...
+Tyyliin 1. vuoden opiskelijat... 2. vuoden opiskelijat...
+
 ## Ymmärtäminen (toivottavia)
 * Luetun ymmärtäminen
 * Kieli (Englanti/Suomi)
