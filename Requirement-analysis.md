@@ -37,8 +37,7 @@ The product is a game meant to help nursing student identify different drugs and
 
 ### Supplier
 
-  * Who is the supplier, contact information ?
-  * If the information is in the project plan, link here!
+The supplier for the software is the Group F from the systems project class IZP2010. Group F consists of five people: Harri Vastamäki, Jani Kähkönen, Mikko Tella, Simo Salonen and Toni Pajukanta. All five people of the group are second year students at JAMK University of Applied Sciences.
 
 ### Timetable
 
@@ -47,6 +46,7 @@ The product is a game meant to help nursing student identify different drugs and
 
 | Sprint | Start | Finish | 
 |:-----:|:-----:|:-----:|
+| Translating documents | 11.1.2016 | 1.2.2016 |
 | Customer profile meetings | 28.1.2016 | 28.1.2016 |
 |  |  |  |
 |  |  |  |
