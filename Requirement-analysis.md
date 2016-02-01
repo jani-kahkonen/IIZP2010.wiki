@@ -3,17 +3,17 @@
 This document is a "living document", that is constantly updating. It is a rough requirement analysis frame. It's structure can and must be modified! The goal is to create a document, which combines service model and software design.
 
 
-## XXXXXX-service/software requirement analysis
+## Drug ID-software requirement analysis
 
 Document version 1.0
 
 ### Classification of material
 
-Private/Public
+Public
 
 ### Permissions
 
-Who owns the document?
+Group F
 
 
 
@@ -51,7 +51,7 @@ Table of contents ?
 
 | Sprint | Start | Finish | | | 
 |:-----:|:-----:|:-----:|:-----:|:-----:|
-| Customer profile meetings | 1.2.2017 | 12.2.2017 |  | P3 |
+| Customer profile meetings | 28.1.2016 | 28.1.2016 |  | P3 |
 | Stakeholder meeting | 13.2.2017 | |  | P4 |
 | Preview | 25.2.2017 | |  | P1 |
 | Present the requirement analysis | 28.2.2017 | 12.2.2017 |  | P1 |
@@ -62,7 +62,7 @@ Table of contents ?
 
 https://en.wikipedia.org/wiki/Stakeholder_analysis
 
-Who is interested in the service/software or who has something to say about the development ?
+Who is interested in the software or who has something to say about the development ?
 
   * Mungo consulting Oy, Service provider
   * RahoittajaA, Company shareholder, Bankoman Oy, owns 55 %
@@ -93,12 +93,10 @@ Going through the service path with named stakeholder members.
 
 ## Customer Profiles
 
-  * Customer 1, Mauno Mainio, 67, retiree, Vierumäki, from Northern-Savo (Math teacher)
-  * Customer 2, Riku Rikas, 30, IT Entrepreneur, unknown, from nomands land 
-  * Customer 3, Siiri Koikkalainen 99, great-grandmother, Hankasalmi, (Blind)
-  * Customer 4, John Rambu, 55, unknown, Helsinki, (Bad Man)
-  * Customer 5, 
-  * Customer 6
+  * 1st year student, Mauno Mainio, 20, student, Vierumäki, from Northern-Savo (Math teacher)
+  * 2nd year student, Riku Rikas, 22, student, unknown, from nomands land 
+  * 3rd year student, Siiri Koikkalainen 23, student, Hankasalmi, (Blind)
+  * Graduated nurse, John Rambu, 26, nurse, Helsinki, (Bad Man)
 
 ## Customer Journey Maps
 
