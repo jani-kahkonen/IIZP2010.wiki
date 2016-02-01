@@ -27,24 +27,24 @@ In this context internal communication means communication inside the team. Its 
 X Internal communication uses both formal and unofficial channels. The project team assembles [on mondays] for a weekly team meeting in which the following weeks tasks are planned and previous tasks are revisited. [Project manager prepares the agenda and writes a weekly schedule which is setup in the LN database and on the noticeboard.]  Also all documentation related to the project is kept in a [document database], which the team is actively monitoring. The secretary informs the team about every meaningful event by email and writes a memo.
  
 Both internal and external communications are supported by the following:
--	[LN application], in which other contacts are included. (f.ex. a phonecall to the client). 
+-	[LN application], in which other contacts are included. (f.ex. a phone call to the client). 
  
--	[A , jonka avulla ryhmän LN sähköpostiosoitteeseen tullut posti jaetaan edelleen projektiryhmäläisten henkilökohtaisiin sähköpostiosoitteisiin.]
+-	[A application, with which the team's LN email received is forwarded to team members' personal email addresses.]
 
-#	Viestintä ohjaajien kanssa
+#	Communication with the instructors
 
-Projektiryhmän ja ohjaajien välisen viestinnän tehtävä on mahdollistaa ohjaajille esteetön ja täydellinen projektin seuranta ja sitä kautta antaa heille riittävät resurssit tukea projektin etenemistä. Keskeisin viestintäkanava tulee olemaan [LN dokumenttitietokanta] sekä [keskiviikkoiset] ohjaajapalaverit [hh]:n kanssa. Projektisihteeri valmistelee ohjaajapalaverien esityslistat ja kirjoittaa niistä muistiot. Edellä mainittujen viestintäkanavien lisäksi tärkein viestintätapa on [sähköposti], muita tapoja käytetään mahdollisuuksien mukaan ja tarvittaessa. Kaikista keskeisistä projektiin liittyvistä tapahtumista tiedotetaan ohjaajille ainakin yhdellä edellä mainituista kanavista.
+Communication between the team and the instructors is there to enable the instructors to follow the project completely and without barriers and through that, give the team enough resources and support the progress of the team. The most vital communications channel will be the [LN document database] and [Wednesday] instructor meetings with [hh]. The secretary prepares the instructor meetings agenda and writes memos. The most important communications tool after what was mentioned above is [e-mail], other means are used when possible and needed. The instructors are informed about the most vital events concerning the project by at least one of the ways of communicating mentioned above.
 
-#	Viestintä toimeksiantajan edustajien kanssa
+#	Communications with the representatives of the client
 
-Projektiryhmän ja toimeksiantajan edustajien välisessä viestinnässä ovat keskeisessä asemassa [erilaiset kokoukset ja tapaamiset]. Näistä säännöllisiä ovat johtoryhmän kokoukset, joihin esityslistan valmistelee projektipäällikkö. Edellisten lisäksi käytetään ensisijaisena viestintäkanavana [sähköpostia] ja toissijaisena [puhelinta]. Kaikista projektia koskevista dokumenteistä lähettää projektisihteeri sähköpostitse kopiot toimeksiantajan edustajille. Juoksevissa asioissa toimeksiantajan puolesta vastaa [nn] ja projektin hallinnosta [yy].
+The communications between the client and the team are crucial [various meetings and conferences]. Regular among these are board meetings, for which an agenda is prepared by the team manager. Additionally, the primary communications channel used is  [e-mail] and secondary [phone]. The secretary sends a copy of every document to the representatives of the client by e-mail. Subjects in motion are handled by [nn] and governing by [yy].
 
-#Viestintä ulkopuolisten kanssa
+#Communication with outsiders
 
-Viestinnässä ulkopuolisten kanssa käytetään projektiryhmäläisten omaa harkintaa.  Osalle ulkopuolisista sidosryhmistä (muut projektit, osa laitoksen henkilökunnasta) on mahdollisuus viestiä [LN keskustelutietokannan] avulla. Lisäksi ulkopuolisille sidosryhmille on tarjolla informaatiota X projektin www sivustossa.
+When communicating with outsiders, own judgement is used.  For some outsiders (other projects, staff of the institution) it is possible to communicate using the [LN conversation database]. In addition, other information is presented on the projects web page.
 
 
-#	Viestinnän seuranta ja arviointi
+#	Monitoring and estimating communications
 
-Viestinnän onnistumista arvioidaan projektin aikana jatkuvasti ja erityisesti viikko- ja ohjaajapalavereissä sekä viestintäopintojen yhteydessä.  Mahdollisiin epäkohtiin puututaan välittömästi ja viestintäsuunnitelmaa muutetaan tarpeen niin vaatiessa.
+Success of communications is continuously estimated during the project, specifically in conjunction with the instructor meetings and communications education.  Possible shortcomings are dealt with immediately and this communications plan is edited if necessary.
 
