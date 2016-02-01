@@ -1,10 +1,10 @@
 | RISK ID |	Description | Severity | Who handles | How to act |
 |:----|:----|:----|:----|:----|:----|
-| RISK01 | Team member becomes sick |  V3 |  DonaldDuck | Inform team leader and if necessary to the client as well. Check [Viestintäsuunnitelma]() |
-| RISKXX | | | | |
-| RISKXX | | | | |
-| RISKXX | | | | |
-| RISKXX | | | | |
+| RISK01 | Team member becomes sick |  V3 |  Jani | Inform team leader and if necessary to the client as well. Check [Viestintäsuunnitelma]() |
+| RISKXX |Designing failed | V1 | Harri | Redo plans |
+| RISKXX |Programming wont start | V2 | Harri | Helps |
+| RISKXX |An accident or bug | V2 | Simo | Finds bug |
+| RISKXX |PHP is tot hard | V1 | Toni | Toni is good in PHP |
 | RISKXX | | | | |
 | RISKXX | | | | |
 | RISKXX | | | | |
