@@ -49,12 +49,12 @@ Table of contents ?
   * What are we initially going to do and when ?
   * Would be good if this was part of the project plan ?
 
-| Sprint | Start | Finish | | | 
-|:-----:|:-----:|:-----:|:-----:|:-----:|
-| Customer profile meetings | 28.1.2016 | 28.1.2016 |  | P3 |
-|  |  | |  |  |
-|  |  | |  |  |
-|  |  |  |  |  |
+| Sprint | Start | Finish | 
+|:-----:|:-----:|:-----:|
+| Customer profile meetings | 28.1.2016 | 28.1.2016 |
+|  |  |  |
+|  |  |  |
+|  |  |  |
 
 ## Stakeholders and customers for service/software 
 
