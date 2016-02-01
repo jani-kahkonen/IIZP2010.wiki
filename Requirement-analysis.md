@@ -29,10 +29,9 @@ Table of contents ?
   * Important to know
   * Essential to the reader ?
 
-### Short product/service description
+### Short product description
 
-  * What is expected of this product/service? In short
-  * Customer stories
+Product is a game meant to help nursing student identify different drugs and their components.
 
 ### Client
 
