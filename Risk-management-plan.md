@@ -5,7 +5,7 @@
 | RISKXX |Programming wont start | V2 | Harri | Helps |
 | RISKXX |An accident or bug | V2 | Simo | Finds bug |
 | RISKXX |PHP is too hard | V1 | Toni | Toni is good in PHP |
-| RISKXX | | | | |
+| RISKXX |Programs is too hard | V2 | Jani | Helps |
 | RISKXX | | | | |
 | RISKXX | | | | |
 | RISKXX | | | | |
