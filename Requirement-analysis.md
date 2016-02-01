@@ -24,14 +24,11 @@ Table of contents ?
 
 ## Introduction
 
-  * What is the purpose of this document? 
-  * What is it about ? 
-  * Important to know
-  * Essential to the reader ?
+The purpose of this document is to analyse the requirements for the software. This document contains a short description about the product and the people involved with the product. There is also a list of different features and short descriptions about them. We've also identified possible risks this project might face and how to deal with them.
 
 ### Short product description
 
-Product is a game meant to help nursing student identify different drugs and their components.
+The product is a game meant to help nursing student identify different drugs and their components. The game will be a web based browser game. The game will have different difficulty levels ranging from starting students to graduated students. The game can be played using a browser on computer or on mobile devices.
 
 ### Client
 
@@ -93,8 +90,8 @@ Going through the service path with named stakeholder members.
 ## Customer Profiles
 
   * 1st year student, Iina Innokas, 20, student, Lahti, High school graduate
-  * 2nd year student, Riku Rikas, 22, student, Jyväskylä, from nomands land 
-  * 3rd year student, Siiri Koikkalainen 23, student, Hankasalmi, (Blind)
+  * 2nd year student, Riku Rikas, 22, student, Jyväskylä, Has basic knowledge of drugs 
+  * 3rd year student, Siiri Koikkalainen 23, student, Hankasalmi, 
   * Graduated nurse, Heli Hoitaja, 26, nurse, Helsinki, Already has some experience
 
 ## Customer Journey Maps
@@ -103,13 +100,8 @@ Going through the service path with named stakeholder members.
 
 ## Service Domain areas
 
-What type of domains the service/software can be divided to.
+The software is a web based browser game. It can be used on a computer or on mobile devices.
 
-Is there different versions for different platforms? If so, what?
-
-  * Desktop version ?
-  * Mobile version ?
-  * Field version ?  
 
 Different sections of the software ?
 
