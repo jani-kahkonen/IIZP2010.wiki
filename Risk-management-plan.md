@@ -4,7 +4,7 @@
 | RISKXX |Designing failed | V1 | Harri | Redo plans |
 | RISKXX |Programming wont start | V2 | Harri | Helps |
 | RISKXX |An accident or bug | V2 | Simo | Finds bug |
-| RISKXX |PHP is tot hard | V1 | Toni | Toni is good in PHP |
+| RISKXX |PHP is too hard | V1 | Toni | Toni is good in PHP |
 | RISKXX | | | | |
 | RISKXX | | | | |
 | RISKXX | | | | |
