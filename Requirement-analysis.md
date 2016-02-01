@@ -52,9 +52,9 @@ Table of contents ?
 | Sprint | Start | Finish | | | 
 |:-----:|:-----:|:-----:|:-----:|:-----:|
 | Customer profile meetings | 28.1.2016 | 28.1.2016 |  | P3 |
-| Stakeholder meeting | 13.2.2017 | |  | P4 |
-| Preview | 25.2.2017 | |  | P1 |
-| Present the requirement analysis | 28.2.2017 | 12.2.2017 |  | P1 |
+|  |  | |  |  |
+|  |  | |  |  |
+|  |  |  |  |  |
 
 ## Stakeholders and customers for service/software 
 
@@ -93,10 +93,10 @@ Going through the service path with named stakeholder members.
 
 ## Customer Profiles
 
-  * 1st year student, Mauno Mainio, 20, student, Vierumäki, from Northern-Savo (Math teacher)
-  * 2nd year student, Riku Rikas, 22, student, unknown, from nomands land 
+  * 1st year student, Iina Innokas, 20, student, Lahti, High school graduate
+  * 2nd year student, Riku Rikas, 22, student, Jyväskylä, from nomands land 
   * 3rd year student, Siiri Koikkalainen 23, student, Hankasalmi, (Blind)
-  * Graduated nurse, John Rambu, 26, nurse, Helsinki, (Bad Man)
+  * Graduated nurse, Heli Hoitaja, 26, nurse, Helsinki, Already has some experience
 
 ## Customer Journey Maps
 
