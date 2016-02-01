@@ -1,15 +1,15 @@
 | RISK ID |	Description | Severity | Who handles | How to act |
 |:----|:----|:----|:----|:----|:----|
 | RISK01 | Team member becomes sick |  V3 |  Jani | Inform team leader and if necessary to the client as well. Check [Viestintäsuunnitelma]() |
-| RISKXX |Designing failed | V1 | Harri | Redo plans |
-| RISKXX |Programming wont start | V2 | Harri | Helps |
-| RISKXX |An accident or bug | V2 | Simo | Finds bug |
-| RISKXX |PHP is too hard | V1 | Toni | Toni is good in PHP |
-| RISKXX |Programs is too hard | V2 | Jani | Helps |
-| RISKXX |Time is running out | V2 | Simo | Make simpler program |
-| RISKXX |Balanze is not good between group members | V2 | Toni | Make peace and share resources |
-| RISKXX | | | | |
-| RISKXX | | | | |
+| RISK02 |Designing failed | V1 | Harri | Redo plans |
+| RISK03 |Programming wont start | V2 | Harri | Helps |
+| RISK04 |An accident or bug | V2 | Simo | Finds bug |
+| RISK05 |PHP is too hard | V1 | Toni | Toni is good in PHP |
+| RISK06 |Programs is too hard | V2 | Jani | Helps |
+| RISK07 |Time is running out | V2 | Simo | Make simpler program |
+| RISK08 |Balanze is not good between group members | V2 | Toni | Make peace and share resources |
+| RISK09 | | | | |
+| RISK10 | | | | |
 
 | Severity Level | Description | Other |
 |:----:|:----:|:----:|
