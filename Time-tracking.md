@@ -7,7 +7,7 @@
 |  |  |  |  |
 |  |  |  |  |
 |  |  |  |  |
-| Total hours | =  | 3/90 h | Approximate total time 90 h |
+| Total hours | =  | 3/100 h | Approximate total time 100 h |
 
 ## Jani Kähkönen
 
@@ -18,7 +18,7 @@
 |  |  |  |  |
 |  |  |  |  |
 |  |  |  |  |
-| Total hours | =  | 2/90 h | Approximate total time 90 h |
+| Total hours | =  | 2/100 h | Approximate total time 100 h |
 
 ## Mikko Tella
 
@@ -29,7 +29,7 @@
 |  |  |  |  |
 |  |  |  |  |
 |  |  |  |  |
-| Total hours | =  | 13/90 h | Approximate total time 90 h |
+| Total hours | =  | 3.5/100 h | Approximate total time 100 h |
 
 ## Simo Salonen
 
@@ -40,7 +40,7 @@
 |  |  |  |  |
 |  |  |  |  |
 |  |  |  |  |
-| Total hours | =  | 13/90 h | Approximate total time 90 h |
+| Total hours | =  | 1/100 h | Approximate total time 100 h |
 
 ## Toni Pajukanta
 
@@ -51,6 +51,6 @@
 |  |  |  |  |
 |  |  |  |  |
 |  |  |  |  |
-| Total hours | =  | 2/90 h | Approximate total time 90 h |
+| Total hours | =  | 2.40/100 h | Approximate total time 100 h |
 
 
