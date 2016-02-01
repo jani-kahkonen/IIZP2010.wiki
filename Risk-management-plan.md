@@ -6,8 +6,8 @@
 | RISKXX |An accident or bug | V2 | Simo | Finds bug |
 | RISKXX |PHP is too hard | V1 | Toni | Toni is good in PHP |
 | RISKXX |Programs is too hard | V2 | Jani | Helps |
-| RISKXX | | | | |
-| RISKXX | | | | |
+| RISKXX |Time is running out | V2 | Simo | Make simpler program |
+| RISKXX |Balanze is not good between group members | V2 | Toni | Make peace and share resources |
 | RISKXX | | | | |
 | RISKXX | | | | |
 
