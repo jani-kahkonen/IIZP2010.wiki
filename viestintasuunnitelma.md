@@ -1,19 +1,20 @@
-Alkuperäinen löytyy täältä! http://homes.jamk.fi/~huojo/opetus/IIZP2010/
+Original is here! http://homes.jamk.fi/~huojo/opetus/IIZP2010/
 
 
-Tämä on wiki muotoinen viestintäsuunnitelman esimerkki...
+This is wiki shaped commuintcation plan example...
 
 
-#	Johdanto
+#	Introduction
 
-Tämä viestintäsuunnitelman tarkoituksena on määritellä X projektin yhteydessä käytetyt viestintämenetelmät ja  kanavat. Selkeällä ja yhdenmukaisella viestinnällä varmistetaan informaation kulku ja vaikutetaan projektin laatutavoitteiden toteutumiseen.
-#	Projektin osapuolet
+Purpose of this commucinations plan is define in X project used commucation method and channels. With clear and uniform commucination is ensured moving of the information an affected quality targets of project achievement.
 
-## Projektin osapuolet voidaan jakaa viestinnän näkökulmasta neljään eri ryhmään:
-  1.	Projektiryhmän jäsenet (nn, yy, zz, ym)
-  2.	Projektin ohjaajat ([hh], jj, kk)
-  3.	Toimeksiantajan edustajat (aa, bb, cc)
-  4.	Ulkopuoliset henkilöt (esim. laitoksen johtaja, asiantuntijat jne.)
+#	Project parties
+
+## Project parties can be shared in view of communication to four different group:
+  1.	Members of project group (nn, yy, zz, ym)
+  2.	Supervisors of project ([hh], jj, kk)
+  3.	Representatives of principal (aa, bb, cc)
+  4.	External persons (for example leader of project, experts and so on.)
 Tässä suunnitelmassa luodaan pohja projektiryhmän ja kolmen muun projektin sidosryhmän väliselle viestinnälle. 
 
 #	Yleiset viestintäkanavat
@@ -21,6 +22,7 @@ Tässä suunnitelmassa luodaan pohja projektiryhmän ja kolmen muun projektin si
 X projektilla on käytettävissään viestintää varten: puhelin, telefax, sähköposti, LN tietokannat, posti, sisäinen posti, www, ilmoitustaulu sekä luonnollisesti erilaiset kirjallisen ja verbaalisen viestinnän muodot. 
 # Kirjallisessa viestinnässä käytettävät mallit
 Projektiin liittyvässä kirjallisessa viestinnässä käytetään Yrityksen viestintä –kirjassa (Kortetniemi, 1997) esitettyjä asiakirjamalleja / JAMKin raportointiohjetta / jotain muuta (mitä?). Dokumenttien elektroninen tallennusmuoto määritellään tarkemmin erityisessä dokumentointisuunnitelmassa. 
+ 
 #	Internal communication
 
 In this context internal communication means communication inside the team. Its goal is to relay information related to the project for all of the team members and so it helps the teamwork and forms team identity. Additionally internal communication works as a foundation for all outer communication.
