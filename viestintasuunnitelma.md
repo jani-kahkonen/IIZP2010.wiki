@@ -15,14 +15,16 @@ Purpose of this commucinations plan is define in X project used commucation meth
   2.	Supervisors of project ([hh], jj, kk)
   3.	Representatives of principal (aa, bb, cc)
   4.	External persons (for example leader of project, experts and so on.)
-Tässä suunnitelmassa luodaan pohja projektiryhmän ja kolmen muun projektin sidosryhmän väliselle viestinnälle. 
+In this plan wil be created  base between project group and three other binding groups of project communication
 
-#	Yleiset viestintäkanavat
+#	Common commucination channels
 
-X projektilla on käytettävissään viestintää varten: puhelin, telefax, sähköposti, LN tietokannat, posti, sisäinen posti, www, ilmoitustaulu sekä luonnollisesti erilaiset kirjallisen ja verbaalisen viestinnän muodot. 
-# Kirjallisessa viestinnässä käytettävät mallit
-Projektiin liittyvässä kirjallisessa viestinnässä käytetään Yrityksen viestintä –kirjassa (Kortetniemi, 1997) esitettyjä asiakirjamalleja / JAMKin raportointiohjetta / jotain muuta (mitä?). Dokumenttien elektroninen tallennusmuoto määritellään tarkemmin erityisessä dokumentointisuunnitelmassa. 
- 
+X project has available for commucinations:phone, telefax, email, Ln databases, post, internal post, wwww, notice board
+and naturally different written and verbal commucinationsa shapes.
+
+# Models used in written communication
+In written commucination joined to project is used Yrityksen viestintä -book (Kortetniemi, 1997) showed documents / JAMKs reporting advices / something else (what?). Electronic saving form is defined more accurarely in special documentation plan.
+
 #	Internal communication
 
 In this context internal communication means communication inside the team. Its goal is to relay information related to the project for all of the team members and so it helps the teamwork and forms team identity. Additionally internal communication works as a foundation for all outer communication.
