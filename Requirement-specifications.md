@@ -105,22 +105,23 @@ The software is a web based browser game. It can be used on a computer or on mob
 
 Different sections of the software ?
 
-  * Control panel ?
-  * Database-services ?
+  * Login screen
+  * Home page
   * User interface ?
   * Authentication ?
   * Billing ?
 
 ## The most important features
 
-  * List of the main features
+  * Identifying different drugs and their components
+  * Simple drug calculations
   * What are the core features ?
   * [Check MVP - Minimum Viable Product Features](https://en.wikipedia.org/wiki/Minimum_viable_product)
 
-### Feature 1
+### Login
 
-  * Description
-  * Requirements for this feature ?
+  * Facebook
+  * User created profile
   * User interface view ?
   * Note in testing
 
