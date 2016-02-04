@@ -16,7 +16,7 @@ Each group copies the wiki page into their own github repository.
 | [Communication plan](viestintasuunnitelma) | | | | |
 | [Risk management plan](Risk-management-plan) | | | | |
 | [Project contract](projektisopimus) | | | | |
-| [Requirement analysis](Requirement-analysis) | | | | |
+| [Requirement specifications](Requirement-specifications) | | | | |
 | [Technical documentation](suunnittelu-ja-toteutus) | | | | |
 | [Instructions & documentation](installation-guide) | | | | |
 | [Project checklist](https://github.com/JAMK-IT/IIZP2010-system-project/wiki/projektin-tarkistuslista) | | | | |
