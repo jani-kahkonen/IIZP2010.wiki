@@ -125,9 +125,9 @@ Different sections of the software ?
   * User interface view ?
   * Note in testing
 
-### Feature 2
+### High Score
 
-  * Description
+  * You can see the top five high scoring players
   * Requirements for this feature ?
   * UI view ?
   * Note in testing
