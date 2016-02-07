@@ -32,8 +32,8 @@ The product is a game meant to help nursing student identify different drugs and
 
 ### Client
 
-  * Who's the client, contact information ?
-  * If the information is in the project plan, link here!
+  * JAMK School of Health and Social studies
+  * Niilo Kuokkanen, Eila-Marjatta Rahunen
 
 ### Supplier
 
@@ -60,16 +60,12 @@ https://en.wikipedia.org/wiki/Stakeholder_analysis
 
 Who is interested in the software or who has something to say about the development ?
 
-  * Mungo consulting Oy, Service provider
-  * RahoittajaA, Company shareholder, Bankoman Oy, owns 55 %
-  * RahoittajaB, Company shareholder, Mauri Bosse, owns 5 %
-  * TuotantotiimiA, fe. Employees, Kalle, Kille, Pelle ja Pöppö
-  * SuurAsiakasA, NordMan Oy, business customer
-  * SuurAsiakasB, Bill Cates Ikkunatehdas, business customer
-  * AsiakasRyhmäX, Retirees
-  * AsiakasRyhmäZ, Emigrants
-  * Bad Man, Bully
-  * Snake Consulting Oy, Rival
+  * Group F, Service provider
+  * JAMK University of Applied Sciences, Sponsor
+  * Marko Rintamäki and Matti Mieskolainen, Teachers 
+  * Nursing students, End users 
+  * Hannelle Tyrväinen, Drug expert
+  * Eila-Marjatta Rahunen and Niilo Kuokkala, Clients
  
 ## Stakeholder map
 
@@ -89,10 +85,10 @@ Going through the service path with named stakeholder members.
 
 ## Customer Profiles
 
-  * 1st year student, Iina Innokas, 20, student, Lahti, High school graduate
-  * 2nd year student, Riku Rikas, 22, student, Jyväskylä, Has basic knowledge of drugs 
-  * 3rd year student, Siiri Koikkalainen 23, student, Hankasalmi, 
-  * Graduated nurse, Heli Hoitaja, 26, nurse, Helsinki, Already has some experience
+  * Iina Innokas is 20 years old nursing student who has just started her studies. She graduated from high school and has some basic knowledge of biology and chemistry. She is interested in learning about drugs, but doesn't have that knowledge just yet. She needs practice in all drug related areas. She is also very busy, so the learning tool needs to be easy and fast to use.
+  * Olli Opiskelija is 22 years old 2nd year nursing student. He already has some basic knowledge about drugs, but he still has a lot to learn. He can beat the easiest level of the drug ID game with relative ease and is now mainly using the second difficulty setting. He still feels like he has a lot to learn and needs an effective and challenging learning tool. 
+  * Veera Valmistuva is 23 years old nearly graduated nursing student. She already has a lot of knowledge and even some hands on experience in different drugs. She knows all the basics, but there are still some expert level things she needs to practice on. She needs a learning tool that can teach her more than just the basics. 
+  * Heli Hoitaja is 26 years old fully graduated nurse. She is already working, so she is in contact with drugs on a daily basis. She is thinking about taking her education further and becoming a doctor. She needs a learning tool that keeps her skills sharp.
 
 ## Customer Journey Maps
 
@@ -107,9 +103,9 @@ Different sections of the software ?
 
   * Login screen
   * Home page
-  * User interface ?
+  * Game
+  * High score
   * Authentication ?
-  * Billing ?
 
 ## The most important features
 
