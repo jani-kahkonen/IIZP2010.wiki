@@ -31,9 +31,7 @@ The definitions, terms and abrevations in the project plan are presented in this
 
 ## 2.1 Introducing the organisation
 
-"The projects organisation includes" "a number of students in the IT -institute at JAMK, instructors, and client representatives. Required graphs are presented in addendum 1."
-
-The team and their information (email and phone number) and the lenght of the terms of the project manager and the secretary are presented in this chapter. "The team completes the tasks assigned to it by the directorate in the allocated time and resources. During the project, the roles of the project manager and secretary are circulated inside the group so that every team member does these jobs at least once."
+The projects organisation includes software engineering students in the IT -institute at JAMK, instructors, and client representatives. This project team is called Group F and it consists of five students: Harri Vastamäki, Jani Kähkönen, Mikko Tella, Simo Salonen and Toni Pajukanta. The project manager for the group is Harri Vastamäki. The instructors for the projects are teachers Marko Rintamäki and Matti Mieskolainen.
 
 Executive group
 
