@@ -1,3 +1,13 @@
+
+
+#                            Our communicationsplan
+
+Members of project are Harri Vastamäki, Jani Kähkönen, Mikko Tella, Toni Pajukanta ja Simo Salonen. Leader of project is Harri Vastamäki. Principal is health care indrustry of JAMK University of Applied Sciemces. External supervisor are teachers an health care persons.
+ 
+#                           Communication ways
+
+In this project is used mainly discourse face to face. Secondly is used electric mail. Phone is also availabel. Group meet in monday mornings. In group is used Trello and Github. Teacher is contacted every monday. Principal is meeted regularly. Toni Pajukanta takes care of database together with other groups equilavent persons.
+
 Original is here! http://homes.jamk.fi/~huojo/opetus/IIZP2010/
 
 
