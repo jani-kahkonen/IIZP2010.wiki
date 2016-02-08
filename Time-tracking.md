@@ -47,10 +47,10 @@
 | Name | Date | Time | Assignments |
 |:----:|:----:|:----:|:----:|
 | Toni | 25.1.2016 | 2 h 40 mins | Translated 3rd chapter of project plan and risk management plan |
+| Toni | 8.2.2016 | 4 h | Translated Project Contract |
 |  |  |  |  |
 |  |  |  |  |
 |  |  |  |  |
-|  |  |  |  |
-| Total hours | =  | 2.40/100 h | Approximate total time 100 h |
+| Total hours | =  | 6.40/100 h | Approximate total time 100 h |
 
 
