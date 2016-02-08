@@ -15,12 +15,12 @@ The project starts with translating all the necessary documents into English. Th
 
 ## 1.3 Defining and interfaces
 
-The project task is elaborated by leaving out non-crucial parts from the system or the project at hand. External limiting factors that interrupt the workflow should also be defined separately. Sets of excercises that are at some point added, but will not be completed during this project, will also be elaborated here. These kinds of tasks could typically be for example, building a user environment and user education. Other exculsions could be for example the lanquage used in the UI. Note: The project completed during this "project period" should not interfere with the timetables of the client's other projects. 
+The project aims to make a game that is light enough to be used with a mobile devices. That means that game will have very simple graphics and not a lot of animation. The graphics are fully in 2D. The game will only be in English. Other languages can be added later, but that is not part of this project. Logging in to the game is going to use Facebook's login system. Other means can be added later, but to play the first version of the game the player must have a Facebook account. 
 
 
 ## 1.4 Rights
 
-"The rights of different parties are defined in the project contract." Unless there is a separate contract that states the rights to the project outcome, the rights will be stated for example in this project plan.
+The rights of different parties are defined in the project contract.
 
 ## 1.5 Terms and definitions
 
