@@ -2,7 +2,7 @@
 
 #                            Our communicationsplan
 
-Members of project are Harri Vastamäki, Jani Kähkönen, Mikko Tella, Toni Pajukanta ja Simo Salonen. Leader of project is Harri Vastamäki. Principal is health care indrustry of JAMK University of Applied Sciemces. External supervisor are teachers an health care persons.
+Members of project are Harri Vastamäki, Jani Kähkönen, Mikko Tella, Toni Pajukanta ja Simo Salonen. Supervisors are teahchers. Representative of principal is School of Health and Social Studies of JAMK University of Applied Sciences.
  
 #                           Communication ways
 
