@@ -31,20 +31,14 @@ The definitions, terms and abrevations in the project plan are presented in this
 
 ## 2.1 Introducing the organisation
 
-The projects organisation includes software engineering students in the IT -institute at JAMK, instructors, and client representatives. This project team is called Group F and it consists of five students: Harri Vastamäki, Jani Kähkönen, Mikko Tella, Simo Salonen and Toni Pajukanta. The project manager for the group is Harri Vastamäki. The instructors for the projects are teachers Marko Rintamäki and Matti Mieskolainen.
+The projects organisation includes software engineering students in the IT -institute at JAMK, instructors, and client representatives. This project team is called Group F and it consists of five students: Harri Vastamäki, Jani Kähkönen, Mikko Tella, Simo Salonen and Toni Pajukanta. Harri Vastamäki acts as a group manager. The instructors for the projects are teachers Marko Rintamäki and Matti Mieskolainen.
 
-Executive group
-
-"The executive group consists of representatives chosen from the team, the instructors and the client. All kinds of people and experts can be invited to the board meeting. The line up of the board is presented in the addendum of the project contract. " 
-
-Support group
-
-"The support groups task is to give content-related advice to complete the project. Other reference groups (client, outside consults, etc.) are presented in this chapter at personal level. The names and contact information of the persons with the client will be listed here as well as their role in the project."
+The client for this project is JAMK School of Health and Social studies. The representatives from the client are Niilo Kuokkanen and Eila-Marjatta Rahunen.
 
 
-## 2.2 Responsabilities and decision making process
+## 2.2 Responsibilities and decision making process
 
-All the responsabilities of the project organisation (executive group, project manager, secretary, team, instructors) are listed here with the decision making process (f.ex. project manager prepares and presents stuff for the board etc...). 
+All decisions regarding this project are made as a group. Everyone is personally responsible for their own assignments. The project manager makes sure everyone has their own assignments. The group has also chosen one person from the group to take part in the database group with other members from other groups. Toni Pajukanta acts as this groups database expert.
 
 # 3. Temporal objectives of the project
 
