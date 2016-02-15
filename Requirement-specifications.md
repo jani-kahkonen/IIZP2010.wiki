@@ -117,32 +117,27 @@ Different sections of the software ?
 ### Login
 
   * Facebook
-  * User created profile
-  * User interface view ?
-  * Note in testing
+  * User created profile?
+
+### Main menu
+
+  * Start a new game
+  * View high score list
+  * Read how to play -instructions
 
 ### High Score
 
   * You can see the top five high scoring players
-  * Requirements for this feature ?
-  * UI view ?
-  * Note in testing
+  * Game counts the streak of right answers
 
-### Feature 3
+### Difficulty levels
 
-  * Description
-  * Requirements for this feature ?
-  * UI view ?
-  * Prototype view ?
-  * Note in testing
+  * Four different difficulties
 
-### Feature 4
+### Game screen
 
-  * Description
-  * Requirements for this feature ?
-  * UI view ?
-  * Prototype view ?
-  * Note in testing
+  * Arrange information into correct order
+  * The amount of information depends on difficulty level
 
 ## Use cases
 
