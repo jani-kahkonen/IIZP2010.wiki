@@ -105,6 +105,6 @@ Commissioned by XYZ / IT Project Y
 
 First Name Last Name   First Name Last Name   First Name Last Name  First Name Last Name
 
-Title/Function         Title/Function         Title/Function        Title/Project Manager
+Title/Function         Title/Function         Title/Function        Project Manager
 
 Other project team members (name of clarifications):
