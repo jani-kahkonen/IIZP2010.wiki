@@ -2,13 +2,11 @@
 
 | Sprint | Time | Assignments |
 |:----:|:----:|:----:|
-| 18.1.2016 | 3 h | Translating documents |
-| 21.1.2016 | 1,5 h | Translating documents |
-| 25.1.2016 | 3 h | Translating documents |
-| 1.2.2016 | 3 h | Gantt chart, Requirement specifications |
-| 4.2.2016 | 1 h | Planning the project |
-| 8.2.2016 | 3 h | Project plan |
-| Total hours | =  | 14,5/100 h | Approximate total time 100 h |
+| S1 | 5 h | Translating documents |
+| S2 | 5 h | Translating documents, planning |
+| S3 | 6 h | Gantt chart, Requirement specifications |
+| S4 | 4 h | Project plan |
+| Total hours | 20/100 h | Approximate total time 100 h |
 
 ## Jani Kähkönen
 
@@ -20,7 +18,7 @@
 | S4 | 4 h | Ninjamock |
 |  |  |  |
 |  |  |  |
-| Total hours | =  | 13/100 h | Approximate total time 100 h |
+| Total hours | 13/100 h | Approximate total time 100 h |
 
 ## Mikko Tella
 
@@ -31,7 +29,7 @@
 | 8.2.2016 | 1h | E-mail to testers |
 |  |  |  |
 |  |  |  |
-| Total hours | =  | 3.5/100 h | Approximate total time 100 h |
+| Total hours | 3.5/100 h | Approximate total time 100 h |
 
 ## Simo Salonen
 
@@ -42,7 +40,7 @@
 |  |  |  |
 |  |  |  |
 |  |  |  |
-| Total hours | =  | 1/100 h | Approximate total time 100 h |
+| Total hours | 1/100 h | Approximate total time 100 h |
 
 ## Toni Pajukanta
 
@@ -53,6 +51,6 @@
 |  |  |  |
 |  |  |  |
 |  |  |  |
-| Total hours | =  | 6.40/100 h | Approximate total time 100 h |
+| Total hours | 6.40/100 h | Approximate total time 100 h |
 
 
