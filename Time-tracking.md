@@ -40,7 +40,7 @@
 | S3 | 2 h | user story |
 | S4 | 2 h | risk managament plan
 |  |  |  |
-| Total hours | 1/100 h | Approximate total time 100 h |
+| Total hours | 8/100 h | Approximate total time 100 h |
 
 ## Toni Pajukanta
 
