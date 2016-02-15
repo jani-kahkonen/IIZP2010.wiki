@@ -1,22 +1,18 @@
 
 
-#                            Our communicationsplan
+#                            Communications plan
 
 Members of the project group are Harri Vastamäki, Jani Kähkönen, Mikko Tella, Toni Pajukanta and Simo Salonen. Supervisors are teachers. Representative of principal is School of Health and Social Studies of JAMK University of Applied Sciences.
  
-#                           Ways of communication
+#                           Ways of communicating
 
-In this project is used mainly discourse face to face. Secondly is used electric mail. Phone is also availabel. Group f meet in monday mornings. In group is used Trello and Github. Teacher is contacted every monday. Principal is meeted regularly. Toni Pajukanta takes care of database together with other groups equilavent persons.
+In this project is used mainly discourse face to face. Secondly is used electric mail. Phone is also available. Group f meets on Monday mornings. The group uses Trello and Github. Teacher is contacted every Monday. Principal is met regularly. Toni Pajukanta takes care of database together with other groups equivalent persons.
 
-Original is here! http://homes.jamk.fi/~huojo/opetus/IIZP2010/
-
-
-This is wiki shaped communication plan example...
 
 
 #	Introduction
 
-The purpose of this communications plan is to define the communication methods and channels used in the IZP2010 project. With clear and uniform communication, information moves unaffected and  is ensured moving of the information an affected quality targets of project achievement.
+The purpose of this communications plan is to define the communication methods and channels used in the IZP2010 project. With clear and uniform communication, information moves unaffected and quality of the product is ensured.
 
 #	Project parties
 
