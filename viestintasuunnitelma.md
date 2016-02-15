@@ -16,7 +16,7 @@ The purpose of this communications plan is to define the communication methods a
 
 #	Project parties
 
-## Project parties can be shared in view of communication to four different group:
+## Project parties can be divided into four different groups based on their respective communications point of view:
   1.	Members of project group (Harri Vastamäki, Simo Salonen, Mikko Tella, Toni Pajukanta, Jani Kähkönen)
   2.	Supervisors of project (Marko Rintamäki, Matti Mieskolainen, Paavo Nelimarkka)
   3.	Representatives of principal (Niilo Kuokkanen, Eila-Marjatta Rahunen)
