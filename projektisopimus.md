@@ -18,7 +18,7 @@ The company is obliged to specify with IT and the Group for a detailed project p
 
 3.2 IT
 
-IT has a responsibility to provide for project a workspace, the existing computer equipment, software as well as other supplies tools and supplies reserved for project. IT also provides for the project process inlet supportive guidance and training during the project. If the project is part of IT's curriculum and it is IT's perspective has teaching objectives, so IT is not responsible of substantive objectives of the project and how to reach them.
+IT has a responsibility to provide for project a workspace, the existing computer equipment, software as well as other tools and supplies reserved for project. IT also provides for the project process inlet supportive guidance and training during the project. If the project is part of IT's curriculum and it is IT's perspective has teaching objectives, so IT is not responsible of substantive objectives of the project and how to reach them.
 
 3.3 Group
 
