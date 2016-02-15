@@ -35,8 +35,8 @@
 
 | Sprint | Time | Assignments |
 |:----:|:----:|:----:|
-| 20.1.2016 | 1 h | translated quality assurance. |
-|  |  |  |
+| S1 | 1 h | translated quality assurance. |
+| S2 | 1 h | user story
 |  |  |  |
 |  |  |  |
 |  |  |  |
