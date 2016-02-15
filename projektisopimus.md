@@ -2,31 +2,44 @@
 
 AGREEMENT OF THE STUDENT PROJECT
 
-PARTIES TO THE AGREEMENT 1
+1 PARTIES TO THE AGREEMENT
 This project agreement (the Agreement) is made of School of Health and Social studies (hereinafter referred as client) and the University of Applied Sciences Technology Business Unit IT Institute (hereinafter referred to as IT) route. Each project (the Group) Member is responsible for performing its contractual obligations on its own behalf (when needed, where appropriate, a separate agreement is made).
 
 2 SCOPE OF AGREEMENT
 The agreement will be agreed about IT software development projects (hereinafter referred to as Project), which involves students. Each project goals are defined in a separate project plan.
 
 3 CONTRACT OBLIGATIONS OF THE PARTIES
-3.1 Client
-The company is obliged to specify with IT and the Group for a detailed project plan, the group is for the duration of the project assigned special equipment, software or other equipment and supplies needed to carry out the project task and which are not included in the IT group supplies, to provide it with the necessary resources to the group and to provide the substantive guidance and training in order to achieve project objectives. The company also has a duty to pay the contributions allocated to it under a separate agreement. IT has a responsibility to provide for project a workspace, the existing computer equipment, software as well as other supplies tools and supplies reserved for project. IT also provides for the project process inlet supportive guidance and training during the project. If the project is part of IT's curriculum and it is IT's perspective has teaching objectives, so IT is not responsible of substantive objectives of the project and how to reach them. The group's task is to implement the project the project plan and its later in accordance with any changes in detail and agreed in the Management Group. In addition, each member of the group is obliged to participate in IT organizing project supporting education and training.
 
-4. RIGHTS OF THE PARTIES OF THE AGREEMENT
-4.1 Assigned
+3.1 Client
+
+The company is obliged to specify with IT and the Group for a detailed project plan, the group is for the duration of the project assigned special equipment, software or other equipment and supplies needed to carry out the project task and which are not included in the IT group supplies, to provide it with the necessary resources to the group and to provide the substantive guidance and training in order to achieve project objectives. The company also has a duty to pay the contributions allocated to it under a separate agreement.
+
+3.2 IT
+
+IT has a responsibility to provide for project a workspace, the existing computer equipment, software as well as other supplies tools and supplies reserved for project. IT also provides for the project process inlet supportive guidance and training during the project. If the project is part of IT's curriculum and it is IT's perspective has teaching objectives, so IT is not responsible of substantive objectives of the project and how to reach them.
+
+3.3 Group
+
+The group's task is to implement the project the project plan and its later in accordance with any changes in detail and agreed in the Management Group. In addition, each member of the group is obliged to participate in IT organizing project supporting education and training.
+
+4 RIGHTS OF THE PARTIES OF THE AGREEMENT
+
+4.1 Client
 
 The client shall have all the rights, including variation and further transfer rights
 
 As defined in the project, the project plan results including all ownership rights the group handed over by the Client of the project outcomes reports, other documents and materials, unless otherwise agreed.
 
+4.2 IT
+
 IT has the right to use the project outputs for limited educational purposes. The company has however, if they so wish right before the expiry of the contract to inspect and limit IT’s remaining material. IT has the right to use the project as reference.
+
+4.3 Group
 
 Student belonging to the group is entitled to use the project as reference.
 
 Each project will be agreed separately, the way in which students can take advantage of the output project has made for their projects.
-----
-1 hour 30 min
-----
+
 5 INTELLECTUAL PROPERTY RIGHTS
 Inventions that may arise in the project, are protected by copyright works or other intellectual property rights protecting intellectual property rights  belong exclusively to the client excluding the exceptions in paragraph 4. If during the project related inventions are created , Client pays a fair compensation to the group members; This compensation will be agreed separately between the group and sponsor by a written agreement.
 
@@ -90,8 +103,8 @@ Jyväskylässä 2016
 
 Commissioned by XYZ / IT Project Y
 
-First Name Last Name First Name Last Name First Name Last Name
+First Name Last Name   First Name Last Name   First Name Last Name  First Name Last Name
 
-Function / Title Function / Title Project Manager
+Title/Function         Title/Function         Title/Function        Title/Project Manager
 
 Other project team members (name of clarifications):
