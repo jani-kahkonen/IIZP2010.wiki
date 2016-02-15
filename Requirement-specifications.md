@@ -58,7 +58,7 @@ The supplier for the software is the Group F from the systems project class IZP2
 
 https://en.wikipedia.org/wiki/Stakeholder_analysis
 
-Who is interested in the software or who has something to say about the development ?
+People interested in the software.
 
   * Group F, Service provider
   * JAMK University of Applied Sciences, Sponsor
@@ -136,6 +136,7 @@ Different sections of the software ?
 
   * Arrange information into correct order
   * The amount of information depends on difficulty level
+  * Drug calculation tasks
 
 ## Use cases
 
@@ -281,11 +282,9 @@ Sometimes it can feel like that: [Release Plan](https://wiki.documentfoundation.
 
 Functions and implementation order
 
-  * Feature 1 - March 2019
-  * Feature 3 - April 2019
-  * Feature 5 - May 2019
-  * Feature 2 - September 2019
-  *     
+  * Game - March 2017
+  * Login - March 2017
+  * High score - April 2017
 
 
 ### Prioritizing 
