@@ -29,7 +29,7 @@
 | S3 | 1h | E-mail to testers |
 | S4 | 1.5h | Finalizing the communications plan |
 |  |  |  |
-| Total hours | 3.5/100 h | Approximate total time 100 h |
+| Total hours | 8/100 h | Approximate total time 100 h |
 
 ## Simo Salonen
 
