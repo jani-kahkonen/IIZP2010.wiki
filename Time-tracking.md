@@ -2,12 +2,13 @@
 
 | Name | Date | Time | Assignments |
 |:----:|:----:|:----:|:----:|
-| Harri | 21.1.2016 | 3 h | Translating requirement analysis |
-|  |  |  |  |
-|  |  |  |  |
-|  |  |  |  |
-|  |  |  |  |
-| Total hours | =  | 3/100 h | Approximate total time 100 h |
+| Harri | 18.1.2016 | 3 h | Translating documents |
+| Harri | 21.1.2016 | 1,5 h | Translating documents |
+| Harri | 25.1.2016 | 3 h | Translating documents |
+| Harri | 1.2.2016 | 3 h | Gantt chart, Requirement specifications |
+| Harri | 4.2.2016 | 1 h | Planning the project |
+| Harri | 8.2.2016 | 3 h | Project plan |
+| Total hours | =  | 14,5/100 h | Approximate total time 100 h |
 
 ## Jani Kähkönen
 
