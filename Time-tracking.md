@@ -14,10 +14,10 @@
 
 | Name | Date | Time | Assignments |
 |:----:|:----:|:----:|:----:|
-| Jani | s1 | 2 h | Translated project plan chapters 5 - 6 |
-| Jani | s2 | 3 h | Planning the project |
-| Jani | s3 | 3 h | Ninjamock |
-| Jani | s4 | 3 h | Ninjamock |
+| Jani | S1 | 2 h | Translated project plan chapters 5 - 6 |
+| Jani | S2 | 3 h | Planning the project |
+| Jani | S3 | 3 h | Ninjamock |
+| Jani | S4 | 3 h | Ninjamock |
 |  |  |  |  |
 |  |  |  |  |
 | Total hours | =  | 11/100 h | Approximate total time 100 h |
