@@ -6,7 +6,7 @@ Members of the project group are Harri Vastamäki, Jani Kähkönen, Mikko Tella,
  
 #                           Ways of communicating
 
-In this project is used mainly discourse face to face. Secondly is used electric mail. Phone is also available. Group f meets on Monday mornings. The group uses Trello and Github. Teacher is contacted every Monday. Principal is met regularly. Toni Pajukanta takes care of database together with other groups equivalent persons.
+In this project, face to face discourse is used mainly. Additionally E-mail is used. Phone is also available. Group f meets on Monday mornings. The group uses Trello and Github. The teacher is contacted every Monday. Principal is met regularly. Toni Pajukanta takes care of database together with other groups equivalent persons.
 
 
 
@@ -25,11 +25,11 @@ The purpose of this communications plan is to define the communication methods a
 
 #	Common communication channels
 
-IZP2010 project has available for communications:phone, telefax, email, Ln databases, post, internal post, www, notice board
+IZP2010 project has available for communications: phone, fax, email, Ln databases, post, internal post, www, notice board
 and naturally different written and verbal communications shapes.
 
 # Models used in written communication
-In written communication joined to project is used Yrityksen viestintä -book (Kortetniemi, 1997) showed documents / JAMK's reporting advice / something else (what?). Electronic saving form is defined more accurately in special documentation plan.
+All written documentation related to the project is written as advised in the book "Yrityksen viestintä"(Kortetniemi, 1997)  / JAMK's reporting advice. Electronic saving form is defined more accurately in a special documentation plan.
 
 #	Internal communication
 
