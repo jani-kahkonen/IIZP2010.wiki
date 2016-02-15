@@ -24,12 +24,12 @@
 
 | Sprint | Time | Assignments |
 |:----:|:----:|:----:|
-| S1 | 3.5 h | Project plan 1 - 2 translated |
-| S2 | 2h | Translations |
-| S3 | 1h | E-mail to testers |
-| S4 | 1.5h | Finalizing the communications plan |
+| S1 | 4h | Project plan 1 - 2 translated |
+| S2 | 3h | Translations |
+| S3 | 2h | E-mail to testers |
+| S4 | 2h | Finalizing the communications plan |
 |  |  |  |
-| Total hours | 8/100 h | Approximate total time 100 h |
+| Total hours | 11/100 h | Approximate total time 100 h |
 
 ## Simo Salonen
 
