@@ -15,7 +15,7 @@ The project starts with translating all the necessary documents into English. Th
 
 ## 1.3 Limitations and interfaces
 
-The project aims to make a game that is light enough to be used with a mobile devices. That means that game will have very simple graphics and not a lot of animation. The graphics are fully in 2D. The game will only be in English. Other languages can be added later, but that is not part of this project. Logging in to the game is going to use Facebook's login system. Other means can be added later, but to play the first version of the game the player must have a Facebook account. 
+The project aims to make a game that is light enough to be used with a mobile devices. That means that game will have very simple graphics and not a lot of animation. The graphics are fully in 2D. The game will only be in English. Other languages can be added later, but that is not part of this project. Logging in to the game is going to use Facebook's and Twitter's login systems. Other means can be added later, but to play the first version of the game the player must have a Facebook or Twitter account. Possible future updates of the game are not part of this project.
 
 
 ## 1.4 Rights
@@ -48,19 +48,20 @@ When the client is satisfied with the MockUp the group will start coding the gam
 
 # 4. Quality assurance
 
-In project applied working ways, tools, guides and standarts. In this chapter is listed all usable ways, tools and standart with versionnumebers. Often principal have some method, which projectgroup should have reason to follow. Principal can also define appearance standarts of comply documents. In other case projectgroup tailors templatest offered by IT-institute version which is suitable for self and principal model. So course sets certain requirements projects following tools and reports, which must be noticed. In course you don’t have to use compulsaritory way tools, so to those use is recommend to make plan right here. Projects Information- and versionpossession basics must be sorted out, so every bindinggroups know place of latest documents. From projectplan and every else projects documents will come many versions, which must be added with versionhistory, that following projects development afterwards is possible. If some single device or software rises over projects achievement view critical position, is good to add responsibility person, which knows that device or software best in group. There is list of things, which is good to plan and made to documents.
+
+In this section is listed all the methods used by the group to make sure the quality of the product is good.
 
 ## 4.1 Temporary- and final result accepting procedure
 
-There will be written that accepting procedure, what have been dealed in project.
+Every decision regarding the project has to be accepted by the majority of the group. In group F that means that three people are the majority.
 
-## 4.2 Possession of changes
+## 4.2 Managing changes
 
-There will be pictured possession procedure of changes to project habits or changes of projects results.
+Possible changes in the project are discussed in the group. If the changes are bigger the group will also discuss them with the clients and instructors.
 
 ## 4.3 Documentation
 
-There will be written where documents will be saved/archived, how they are shared and who is responsible of different documents.
+The documents will be backed up every week.
 
 ## 4.4 Managing risks
 
