@@ -26,8 +26,8 @@
 | Name | Date | Time | Assignments |
 |:----:|:----:|:----:|:----:|
 | Mikko | 25.1.2016 | 3.5 h | Project plan 1 - 2 translated |
-|  |  |  |  |
-|  |  |  |  |
+| Mikko | 1.2.2016 | 2h | Translations |
+| Mikko | 8.2.2016 | 1h | E-mail to testers |
 |  |  |  |  |
 |  |  |  |  |
 | Total hours | =  | 3.5/100 h | Approximate total time 100 h |
