@@ -146,7 +146,7 @@ Different sections of the software ?
 
 ### Use case 1
 
-   * [Registeration](https://github.com/JAMK-IT/TT0S0100-software-desing-and-testing/blob/master/kayttotapauskuvauksen-pohja.md)
+   * [Logging in](https://github.com/JAMK-IT/TT0S0100-software-desing-and-testing/blob/master/kayttotapauskuvauksen-pohja.md)
 
 ### Use case 2
 
