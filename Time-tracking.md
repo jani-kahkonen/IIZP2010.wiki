@@ -24,10 +24,10 @@
 
 | Sprint | Time | Assignments |
 |:----:|:----:|:----:|
-| 25.1.2016 | 3.5 h | Project plan 1 - 2 translated |
-| 1.2.2016 | 2h | Translations |
-| 8.2.2016 | 1h | E-mail to testers |
-| 15.2 | 1.5h | Finalizing the communications plan |
+| S1 | 3.5 h | Project plan 1 - 2 translated |
+| S2 | 2h | Translations |
+| S3 | 1h | E-mail to testers |
+| S4 | 1.5h | Finalizing the communications plan |
 |  |  |  |
 | Total hours | 3.5/100 h | Approximate total time 100 h |
 
