@@ -69,7 +69,7 @@ People interested in the software.
  
 ## Stakeholder map
 
-![](https://www.lucidchart.com/publicSegments/view/afbaa205-0924-40f8-a0a1-96e281aafcf5/image.png)
+![](http://student.labranet.jamk.fi/~H9575/IZP2010/stakeholders.png)
 
   * [Who are the stakeholders?](https://fi.wikipedia.org/wiki/Sidosryhm%C3%A4)
 
