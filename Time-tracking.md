@@ -35,10 +35,10 @@
 
 | Sprint | Time | Assignments |
 |:----:|:----:|:----:|
-| S1 | 1 h | translated quality assurance. |
-| S2 | 1 h | viestintäsuunnitelmaa |
-| S3 | 1 h | user story|
-|  |  |  |
+| S1 | 1.5 h | translated quality assurance. |
+| S2 | 1.5 h | viestintäsuunnitelmaa |
+| S3 | 1.5 h | user story |
+| S4 | 1.5 h | risk managament plan
 |  |  |  |
 | Total hours | 1/100 h | Approximate total time 100 h |
 
