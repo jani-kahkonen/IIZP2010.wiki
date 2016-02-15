@@ -15,12 +15,12 @@
 | Sprint | Time | Assignments |
 |:----:|:----:|:----:|
 | S1 | 2 h | Translating documents |
-| S2 | 3 h | Planning the project |
+| S2 | 4 h | Planning the project |
 | S3 | 3 h | Ninjamock |
-| S4 | 3 h | Ninjamock |
+| S4 | 4 h | Ninjamock |
 |  |  |  |
 |  |  |  |
-| Total hours | =  | 11/100 h | Approximate total time 100 h |
+| Total hours | =  | 13/100 h | Approximate total time 100 h |
 
 ## Mikko Tella
 
