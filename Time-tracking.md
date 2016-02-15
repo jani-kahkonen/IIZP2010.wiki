@@ -35,8 +35,8 @@
 
 | Sprint | Time | Assignments |
 |:----:|:----:|:----:|
-| S1 | 4 h | translated quality assurance |
-| S2 | 2 h | communication plan translated |
+| S1 | 2 h | translated quality assurance |
+| S2 | 2 h | part of communication plan translated |
 | S3 | 2 h | user story |
 | S4 | 2 h | risk managament plan
 |  |  |  |
