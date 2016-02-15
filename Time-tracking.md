@@ -36,8 +36,8 @@
 | Sprint | Time | Assignments |
 |:----:|:----:|:----:|
 | S1 | 1 h | translated quality assurance. |
-| S2 | 1 h | user story
-|  |  |  |
+| S2 | 1 h | viestintäsuunnitelmaa |
+| S3 | 1 h | user story|
 |  |  |  |
 |  |  |  |
 | Total hours | 1/100 h | Approximate total time 100 h |
