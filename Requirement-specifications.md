@@ -142,7 +142,7 @@ Different sections of the software ?
 
 ### The most important use cases in a picture
 
-![](https://www.lucidchart.com/publicSegments/view/6994e113-aa9d-4eeb-ab5d-edc605b604ef/image.png)
+![](http://student.labranet.jamk.fi/~H9575/IZP2010/usecase.png)
 
 ### Use case 1
 
