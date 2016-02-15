@@ -14,7 +14,7 @@
 
 | Sprint | Time | Assignments |
 |:----:|:----:|:----:|
-| S1 | 2 h | Translated project plan chapters 5 - 6 |
+| S1 | 2 h | Translating documents |
 | S2 | 3 h | Planning the project |
 | S3 | 3 h | Ninjamock |
 | S4 | 3 h | Ninjamock |
