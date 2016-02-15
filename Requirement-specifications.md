@@ -48,7 +48,7 @@ The supplier for the software is the Group F from the systems project class IZP2
 |:-----:|:-----:|:-----:|
 | Translating documents | 11.1.2016 | 1.2.2016 |
 | Customer profile meetings | 28.1.2016 | 28.1.2016 |
-|  |  |  |
+| MockUp presentation | 15.2.2016 | 15.2.2016 |
 |  |  |  |
 |  |  |  |
 
@@ -105,19 +105,17 @@ Different sections of the software ?
   * Home page
   * Game
   * High score
-  * Authentication ?
 
 ## The most important features
 
   * Identifying different drugs and their components
   * Simple drug calculations
-  * What are the core features ?
   * [Check MVP - Minimum Viable Product Features](https://en.wikipedia.org/wiki/Minimum_viable_product)
 
 ### Login
 
   * Facebook
-  * User created profile?
+  * Twitter
 
 ### Main menu
 
