@@ -15,13 +15,6 @@ Public
 
 Group F
 
-
-
-## Content
-
-Table of contents ?
-
-
 ## Introduction
 
 The purpose of this document is to analyse the requirements for the software. This document contains a short description about the product and the people involved with the product. There is also a list of different features and short descriptions about them. We've also identified possible risks this project might face and how to deal with them.
