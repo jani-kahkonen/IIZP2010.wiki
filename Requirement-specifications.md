@@ -149,20 +149,20 @@ Different sections of the software
 
   * In this section we can bring up important requirements, which are good to keep in mind!
 
-| Requirement ID | Description | Type | Section | Responsible | Priority | 
-|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|
-|YVA0001| The game has to work on mobile devices | - | P1 |
-|YVA0002| The game has to work on desktop computers | - | P1 |
+| Requirement ID | Description | Type | Priority | 
+|:-----:|:-----:|:-----:|:-----:|
+|YVA0001| The game has to work on mobile devices | Functional | P1 |
+|YVA0002| The game has to work on desktop computers | Functional | P1 |
 
   * How to read the chart: P1 = Very important, P3 = Essential, P5 = Trivial
 
 ## Identified Functional Requirements
 
-| Requirement ID | Description | Type | Section | Responsible | Priority | 
+| Requirement ID | Description | Type | Priority | 
 |:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|
-|VAT0001| The game randomizes the questions | - | - | - | - |
-|VAT0002| The game saves the high scores |  | - | - | - |
-|VAT0003| User can login with Facebook or Twitter |  - | - | - | - |
+|VAT0001| The game randomizes the questions | Coding | P3 |
+|VAT0002| The game saves the high scores | Coding | P5 |
+|VAT0003| User can login with Facebook or Twitter | Functional | P1 |
 
   * How to read the chart: P1 = Very important, P3 = Essential, P5 = Trivial
 
@@ -170,58 +170,6 @@ Different sections of the software
 
   * The game is usable on mobile devices
   * The game is usable on web browsers
-
-# User interface prototype
-
-
-### Prototype introduction
-
-   * Links to the prototype environment
-   * Information needed for the examination of the prototype
-
-
-## Service/software architecture
-
-  * This section can be included as a part of the technical plans. 
-  * It's still good to describe the overall production and it's problems in the requirement analysis.
-  
-
-![](https://camo.githubusercontent.com/5c169deb4debb278bb6219208f577843075ddab3/68747470733a2f2f7777772e64726f70626f782e636f6d2f732f6179707170797376726831316133312f636f6e747269626f6172642d6172636869746563747572652e706e673f646c3d31)
-
-   * [Real life example](https://confluence.csc.fi/display/OPHPALV/Koodistopalvelun+tekninen+dokumentaatio)
-
-
-
-
-### Class Proposal
-
-  * Usually part of a more detailed planning
-  * Can be referred with links
-
-  * Identified class proposals
-
-![](https://www.lucidchart.com/publicSegments/view/16b2b5a7-f349-48bf-8efb-594521131e09/image.png)
-
-### Class Diagram
-
-  * Only a rough description necessary ?
-
-![](https://www.lucidchart.com/publicSegments/view/c680dd6c-6e68-43b7-bf6c-421bbe21a17c/image.png)
-
-### Sequence Diagram
-
-  * Sequence diagrams are a good way to show other things as well
-
-![](https://en.wikipedia.org/wiki/File:CheckEmail.svg)
-
-### Deployment Diagram
-
-  * Could be one of the most useful UML-descriptions in the requirement analysis ?
-  * How will the service/software work as part of the old implementation?
-  * How will the existing system work?
-
-![](https://www.lucidchart.com/publicSegments/view/6f727a36-f880-4dca-b5ac-133f6f860697/image.png)
-
 
 ## Risk-based pretesting plan 
 
