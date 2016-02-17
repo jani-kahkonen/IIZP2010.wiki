@@ -73,16 +73,6 @@ People interested in the software.
 
   * [Who are the stakeholders?](https://fi.wikipedia.org/wiki/Sidosryhm%C3%A4)
 
-
-## General Customer Journey
-
-![](https://camo.githubusercontent.com/1429ec848bc406a1bc7f38874188e4af03d3ee46/68747470733a2f2f7777772e64726f70626f782e636f6d2f732f6c6f7076357a6a6a337076676261392f757365725f6a6f75726e6579732d30322e706e673f646c3d31)
-
-Going through the service path with named stakeholder members.
-
-
-  *  [What is a service path?](https://www.google.fi/search?q=palvelupolku&espv=2&biw=1626&bih=843&site=webhp&tbm=isch&tbo=u&source=univ&sa=X&ved=0ahUKEwjU3Kn22pnKAhWDWywKHWrDB-wQsAQIHA)
-
 ## Customer Profiles
 
   * Iina Innokas is 20 years old nursing student who has just started her studies. She graduated from high school and has some basic knowledge of biology and chemistry. She is interested in learning about drugs, but doesn't have that knowledge just yet. She needs practice in all drug related areas. She is also very busy, so the learning tool needs to be easy and fast to use.
@@ -90,16 +80,13 @@ Going through the service path with named stakeholder members.
   * Veera Valmistuva is 23 years old nearly graduated nursing student. She already has a lot of knowledge and even some hands on experience in different drugs. She knows all the basics, but there are still some expert level things she needs to practice on. She needs a learning tool that can teach her more than just the basics. 
   * Heli Hoitaja is 26 years old fully graduated nurse. She is already working, so she is in contact with drugs on a daily basis. She is thinking about taking her education further and becoming a doctor. She needs a learning tool that keeps her skills sharp.
 
-## Customer Journey Maps
-
-  * Expand description  ?
 
 ## Service Domain areas
 
 The software is a web based browser game. It can be used on a computer or on mobile devices.
 
 
-Different sections of the software ?
+Different sections of the software
 
   * Login screen
   * Home page
@@ -108,9 +95,9 @@ Different sections of the software ?
 
 ## The most important features
 
+  * Login service
   * Identifying different drugs and their components
   * Simple drug calculations
-  * [Check MVP - Minimum Viable Product Features](https://en.wikipedia.org/wiki/Minimum_viable_product)
 
 ### Login
 
