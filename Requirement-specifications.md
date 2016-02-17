@@ -139,9 +139,9 @@ Different sections of the software
 
 | Requirement ID | Description | Type | Section | Responsible | Priority | 
 |:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|
-|RISK001| Login service is unavailable | - | P1 |
-|RISK002| The usability of the service is low during heavy traffic | Functional |  | P5 |
-|RISK003| The usability of the service with a slow net connection | Functional | - | P3 |
+|RISK001| Login service is unavailable | - | - | - | - | P1 |
+|RISK002| Can't load information from the database | - | - | - | P1 |
+|RISK003| The questions aren't randomizing properly | - | - | - | P3 |
 
   * How to read the chart: P1 = Very important, P3 = Essential, P5 = Trivial
 
@@ -151,9 +151,8 @@ Different sections of the software
 
 | Requirement ID | Description | Type | Section | Responsible | Priority | 
 |:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|
-|YVA0001| The service has to work on Android from version 4.x | Technical | "ASAP"-production team | P1 |
-|YVA0002| The service has to work on Windows Phone | Execution |  "ASAP"-production team | P2 |
-|YVA0003| The service has to work on Windows 95, because the boss has it installed! | Execution |  "ASAP"-production team | P5 |
+|YVA0001| The game has to work on mobile devices | - | - | - | P1 |
+|YVA0002| The game has to work on desktop computers | - | - | - | P1 |
 
   * How to read the chart: P1 = Very important, P3 = Essential, P5 = Trivial
 
@@ -161,30 +160,16 @@ Different sections of the software
 
 | Requirement ID | Description | Type | Section | Responsible | Priority | 
 |:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|
-|VAT0001|  | Functional | "ASAP"-production team | P1 |
-|VAT0002| User can change the password when needed | Functional |  "ASAP"-production team | P5 |
-|VAT0003| After changing the password the user doesn't have to log in again | Functional |  "ASAP"-production team | P3 |
-
-  * How to read the chart: P1 = Very important, P3 = Essential, P5 = Trivial
-
-
-## Identified Quality/Non-Functional Requirements
-
-  * [Examples of information security requirements](https://confluence.csc.fi/display/oppija/10.+Tietoturvavaatimukset)
-
-| Requirement ID | Description | Type | Section | Responsible | Priority | 
-|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|
-|VAL0201| The service has to scale for 1000 users for a moment | Scaling | "ASAP"-production team | P1 |
-|VAL0202| The service availability has to be 99.1 % | Stability |  "ASAP"-production team | P5 |
-|VAL0203| User information is decrypted | Information Security |  "ASAP"-production team | P3 |
+|VAT0001| The game randomizes the questions | - | - | - | - |
+|VAT0002| The game saves the high scores |  | - | - | - |
+|VAT0003| User can login with Facebook or Twitter |  - | - | - | - |
 
   * How to read the chart: P1 = Very important, P3 = Essential, P5 = Trivial
 
 ### Usability
 
-  * What must be taken into account ?
-  * Customer wishes ?
-  * Technological domains/things, that affect usability?
+  * The game is usable on mobile devices
+  * The game is usable on web browsers
 
 # User interface prototype
 
