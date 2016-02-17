@@ -131,21 +131,6 @@ Different sections of the software
 
 ![](http://student.labranet.jamk.fi/~H9575/IZP2010/usecase.png)
 
-### Use case 1
-
-   * [Logging in](https://github.com/JAMK-IT/TT0S0100-software-desing-and-testing/blob/master/kayttotapauskuvauksen-pohja.md)
-
-### Use case 2
-
-   * [Changing password](https://github.com/JAMK-IT/TT0S0100-software-desing-and-testing/blob/master/kayttotapauskuvauksen-pohja.md)
-
-### Use case 3
-
-   * [Example 3](https://github.com/JAMK-IT/TT0S0100-software-desing-and-testing/blob/master/kayttotapauskuvauksen-pohja.md)
-
-### Use case 4
-
-   * [Example 4](https://github.com/JAMK-IT/TT0S0100-software-desing-and-testing/blob/master/kayttotapauskuvauksen-pohja.md)
 
 ## Risks
 
@@ -154,7 +139,7 @@ Different sections of the software
 
 | Requirement ID | Description | Type | Section | Responsible | Priority | 
 |:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|
-|RISK001| Sudden increase in users, for example during an exception | - | P1 |
+|RISK001| Login service is unavailable | - | P1 |
 |RISK002| The usability of the service is low during heavy traffic | Functional |  | P5 |
 |RISK003| The usability of the service with a slow net connection | Functional | - | P3 |
 
