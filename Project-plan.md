@@ -20,7 +20,7 @@ The project aims to make a game that is light enough to be used with a mobile de
 
 ## 1.4 Rights
 
-The rights of different parties are defined in the project contract.
+Group F has the right to modify this document. This document, like all the other documents regarding this project are publicly available on GitHub so anyone who wants to can read them.
 
 
 # 2. Project organisation
@@ -65,41 +65,31 @@ The documents will be backed up every week.
 
 ## 4.4 Managing risks
 
-There will be listed risks, estimate their stability and probality ja try to think measures how the most serious/probalities risk can be prevented before they happen. Besides it would be good have plan how to work, if risk happens.
+The possible risks are listed in the risk management plan.
 
 ## 4.5 Review practice
 
-There will be listed and formatily time tabled projects results reviews from planned base of drawed achievementplan. It will be showed like list, what review will be done, preliminary time, dealed thinks, participant and practices review material deliver (what, when, how).
+The project will be reviewed at regular intervals. These milestones are listed in the course schedule. The fist review will be about the documentations on 18.2.2016.
 
-## 4.6 Plans, which supplements projectplan
+## 4.6 Plans, which supplements project plan
 
-In this part is said, what supplementing projects are available or purposed plan during project (for example, communication-, riskpossession-, testing and introductionplan).
+Other relevant documents regarding this project are risk management plan, communication plan and requirement specifications. 
 
 ## 4.7 checking- and updating paragraph
 
 With help of projectplan will be resonded to deviaton and enviorement changins, so is will be updated during project. In there will be written those time paragraphs, when time position of project is as least checked.
 
-## 4.8 Interruption criterions of project
 
-Right way done projectplan includes also project interruption criterions. These however aren’t is not used in student projects, because projects are used certain hour number to result making and result will be submitted in that condition, when it is at end of course. Projectgroup do however continuingplan, where possible new project starts.
+# 5.0 End of the project
 
-# 5. Information and monitoring of progress (communication plan)
-List the agreed project workspaces and communication, meetings and communication, reporting and information.
+## 5.1 Delivery of the product
 
-# 6.0 End of the project
-## 6.1 Delivery of the project
-The projects end product will be also documented at a reasonable level. The final product may include the client deployment training, possibly the installation or introduction to service. If the role of training for the project is substantial (for example, users of the software have not been involved in the project and do not know how the system works) then project plan includes education plan for a customer. if necessary, project plan will also include a plan for installation and deployment.
+When the project is finished, Group F will write an end of project report about the project.
 
-## 6.2 Recording, archiving, and preservation time of material
-“The project teams documentations to IT Institute, will be stored in the Optima." The client must clearly specify the documents that can be leave to the following projects. Typically, the various plans and the final project report are such documents.
+## 5.2 Recording, archiving, and preservation time of material
 
-## 6.3 Official closure of the project
-It is important to determine when, where or how the project ends. The project closure can be a certain date, level of readiness, consumed hours, consumed amount of money, when the customer deploy the product, warranty has expired or when the customer accepts the product. "The project will end pp-kk-vvvv, when the project contract is due to expire”
+All of the end of project reports will be stored in the Optima service. 
 
-## 6.4 Closing ceremony
-Project ends by the last common seminar, where participants and date are recorded.
+## 5.3 Official closure of the project
 
-## 6.5 Project report.
-Project report will be written before the last Executive Committee meeting. Projects complementary plans will be presented in the attachments.
-
-[Esim](https://confluence.csc.fi/download/attachments/39061136/2014_02_12_+eHops-projektisuunnitelma.doc?version=1&modificationDate=1393499464188)
+This project will end on 28.4.2016. That is the last day of this course and all the groups participating in this course will get their project reviewed then.
