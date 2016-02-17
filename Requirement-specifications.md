@@ -137,11 +137,11 @@ Different sections of the software
    * Identify the risks about the service/sofware.
    * [Risk management](https://fi.wikipedia.org/wiki/Riskienhallinta)
 
-| Requirement ID | Description | Type | Section | Responsible | Priority | 
-|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|
-|RISK001| Login service is unavailable | - | - | - | - | P1 |
-|RISK002| Can't load information from the database | - | - | - | P1 |
-|RISK003| The questions aren't randomizing properly | - | - | - | P3 |
+| Requirement ID | Description | Type | Priority | 
+|:-----:|:-----:|:-----:|:-----:|
+|RISK001| Login service is unavailable | Functional | P1 |
+|RISK002| Can't load information from the database | Database | P1 |
+|RISK003| The questions aren't randomizing properly | Coding | P3 |
 
   * How to read the chart: P1 = Very important, P3 = Essential, P5 = Trivial
 
@@ -151,8 +151,8 @@ Different sections of the software
 
 | Requirement ID | Description | Type | Section | Responsible | Priority | 
 |:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|
-|YVA0001| The game has to work on mobile devices | - | - | - | P1 |
-|YVA0002| The game has to work on desktop computers | - | - | - | P1 |
+|YVA0001| The game has to work on mobile devices | - | P1 |
+|YVA0002| The game has to work on desktop computers | - | P1 |
 
   * How to read the chart: P1 = Very important, P3 = Essential, P5 = Trivial
 
