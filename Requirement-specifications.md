@@ -122,6 +122,9 @@ Different sections of the software
   * The amount of information depends on difficulty level
   * Drug calculation tasks
 
+### NinjaMock demo
+    https://ninjamock.com/s/BK4KS
+
 ## Use cases
 
 ### The most important use cases in a picture
