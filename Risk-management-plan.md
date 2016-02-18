@@ -1,13 +1,13 @@
 | RISK ID |	Description | Severity | Who handles | How to act |
 |:----|:----|:----|:----|:----|:----|
-| RISK01 | Team member becomes sick |  V3 |  Jani | Inform team leader and if necessary to the client as well. Check [Viestintäsuunnitelma]() |
-| RISK02 |Designing failed | V1 | Harri | Redo plans |
-| RISK03 |Programming wont start | V2 | Harri | Helps |
-| RISK04 |An accident or bug | V2 | Simo | Finds bug |
-| RISK05 |PHP is too hard | V1 | Toni | Toni is decent in PHP |
-| RISK06 |Programs is too hard | V2 | Jani | Helps |
-| RISK07 |Time is running out | V2 | Simo | Make simpler program |
-| RISK08 |Balanze is not good between group members | V2 | Toni | Make peace and share resources |
+| RISK01 | Team member becomes sick | V3 | Jani 1-14 days | Inform team leader and if necessary to the client as well. Check [Viestintäsuunnitelma]() |
+| RISK02 |Designing failed | V1 | Harri 1-3 days | Redo plans |
+| RISK03 |Programming wont start | V2 1-3 days| Harri | Helps |
+| RISK04 |An accident or bug | V2 | Simo 1-3 days| Finds bug |
+| RISK05 |PHP is too hard | V1 | Toni 1-3 days | Toni is decent in PHP |
+| RISK06 |Programs or programming is too hard | V2 | Jani 1-3 days| Helps |
+| RISK07 |Time is running out | V2 | Simo 1-3 days | Make simpler program |
+| RISK08 |Balanze is not good between group members | V2 | Toni 1-3 days | Make peace and share resources |
 | RISK09 | | | | |
 | RISK10 | | | | |
 
