@@ -56,7 +56,7 @@ When the client is satisfied with the MockUp the group will start coding the gam
 | Testing | S10 | S15 |
 | End report | S15 | S16 |
 
-## 3.2 GANTT chart
+## 3.3 GANTT chart
 
 ![](http://student.labranet.jamk.fi/~H9096/IZP2010/ganttkuva.PNG)
 
@@ -79,7 +79,7 @@ The documents will be backed up every week.
 
 ## 4.4 Managing risks
 
-The possible risks are listed in the risk management plan.
+The possible risks are listed in the [risk management plan](Risk-management-plan).
 
 ## 4.5 Review practice
 
