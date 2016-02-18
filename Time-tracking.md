@@ -28,6 +28,8 @@
 | S2 | 3h | Translations |
 | S3 | 2h | E-mail to testers |
 | S4 | 2h | Finalizing the communications plan |
+| S5 | 2h | Group roles |
+|  |  |  |
 |  |  |  |
 | Total hours | 11/100 h | Approximate total time 100 h |
 
