@@ -31,7 +31,7 @@
 | S5 | 2h | Group roles |
 |  |  |  |
 |  |  |  |
-| Total hours | 11/100 h | Approximate total time 100 h |
+| Total hours | 13/100 h | Approximate total time 100 h |
 
 ## Simo Salonen
 
