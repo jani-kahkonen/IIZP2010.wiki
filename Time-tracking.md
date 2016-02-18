@@ -46,11 +46,11 @@
 
 | Sprint | Time | Assignments |
 |:----:|:----:|:----:|
-| 25.1.2016 | 2 h 40 mins | Translated 3rd chapter of project plan and risk management plan |
-| 8.2.2016 | 4 h | Translated Project Contract |
+|S1 | 3h | Translated 3rd chapter of project plan and risk management plan |
+| S2 | 2 h | Translated Project Contract |
+| S3 | 2h | Translating Project Contract  |
+| S4 | 2h | Translation of the Project Contract Finished  |
 |  |  |  |
-|  |  |  |
-|  |  |  |
-| Total hours | 6.40/100 h | Approximate total time 100 h |
+| Total hours | 9/100 h | Approximate total time 100 h |
 
 
