@@ -66,6 +66,10 @@ People interested in the software.
 
   * [Who are the stakeholders?](https://fi.wikipedia.org/wiki/Sidosryhm%C3%A4)
 
+## Customer journey map
+
+![](http://student.labranet.jamk.fi/~H9575/IZP2010/customerjourney.png)
+
 ## Customer Profiles
 
   * Iina Innokas is 20 years old nursing student who has just started her studies. She graduated from high school and has some basic knowledge of biology and chemistry. She is interested in learning about drugs, but doesn't have that knowledge just yet. She needs practice in all drug related areas. She is also very busy, so the learning tool needs to be easy and fast to use.
