@@ -2,7 +2,7 @@
 |:----|:----|:----|:----|:----|:----|
 | RISK01 | Team member becomes sick | V3 | Jani 1-14 days | Inform team leader and if necessary to the client as well. Check [Viestintäsuunnitelma]() |
 | RISK02 |Designing failed | V1 | Harri 1-3 days | Redo plans |
-| RISK03 |Programming wont start | V2 1-3 days| Harri | Helps |
+| RISK03 |Programming wont start | V2 | Harri 1-3 days | Helps |
 | RISK04 |An accident or bug | V2 | Simo 1-3 days| Finds bug |
 | RISK05 |PHP is too hard | V1 | Toni 1-3 days | Toni is decent in PHP |
 | RISK06 |Programs or programming is too hard | V2 | Jani 1-3 days| Helps |
@@ -22,4 +22,3 @@
 ## Examples of real life usage
 
   * [Example 1](https://confluence.csc.fi/download/attachments/41157778/2014_04_08+Riskienhallintasuunnitelma+Oppijan+ehops.xls?version=1&modificationDate=1397471961223)
-
