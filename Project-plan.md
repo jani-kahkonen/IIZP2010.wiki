@@ -27,7 +27,7 @@ Group F has the right to modify this document. This document, like all the other
 
 ## 2.1 Introducing the organisation
 
-The projects organisation includes software engineering students in the IT -institute at JAMK, instructors, and client representatives. This project team is called Group F and it consists of five students: Harri Vastamäki, Jani Kähkönen, Mikko Tella, Simo Salonen and Toni Pajukanta. Harri Vastamäki acts as a group manager. The instructors for the projects are teachers Marko Rintamäki and Matti Mieskolainen.
+The projects organisation includes software engineering students in the IT -institute at JAMK, instructors, and client representatives. This project team is called Group F and it consists of five students: Harri Vastamäki, Jani Kähkönen, Mikko Tella, Simo Salonen and Toni Pajukanta. Harri Vastamäki acts as a group manager while Jani Kähkönen is the head developer. Toni Pajukanta is a developer and is responsible for the drug database used in this project. Mikko Tella is a developer and a systems designer in charge of innovation and modern technologies. Simo Salonen is a developer and also in charge of documentation. The instructors for the projects are teachers Marko Rintamäki and Matti Mieskolainen.
 
 The client for this project is JAMK School of Health and Social studies. The representatives from the client are Niilo Kuokkanen and Eila-Marjatta Rahunen.
 
