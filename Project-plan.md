@@ -48,7 +48,7 @@ When the client is satisfied with the MockUp the group will start coding the gam
 
 ## 3.2 GANTT chart
 
-![](http://student.labranet.jamk.fi/~H9096/IZP2010/ganttkuva.png)
+![](http://student.labranet.jamk.fi/~H9096/IZP2010/ganttkuva.PNG)
 
 # 4. Quality assurance
 
