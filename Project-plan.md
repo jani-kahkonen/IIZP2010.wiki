@@ -60,6 +60,14 @@ When the client is satisfied with the MockUp the group will start coding the gam
 
 ![](http://student.labranet.jamk.fi/~H9096/IZP2010/ganttkuva.PNG)
 
+## 3.4 Project priority order
+
+1. Simplified game without extra functionality
+2. Simplified UI without extra functionality
+3. Database connection to the game.
+4. Login system
+5. High scores
+
 # 4. Quality assurance
 
 
