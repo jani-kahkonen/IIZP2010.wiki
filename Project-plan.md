@@ -46,6 +46,16 @@ The group will make a MockUp presentation for the client that will show them wha
 
 When the client is satisfied with the MockUp the group will start coding the game. The programming languages the group is using to make the game are PHP and JavaScript. Coding and testing of the game go hand in hand through out the coding until it's finished.
 
+## 3.2 Project schedule
+
+| Task | Start sprint | End sprint |
+|:----:|:----:|:----:|
+| Documentations | S3 | S7 |
+| Database | S6 | S11 |
+| Coding | S8 | S11 |
+| Testing | S10 | S15 |
+| End report | S15 | S16 |
+
 ## 3.2 GANTT chart
 
 ![](http://student.labranet.jamk.fi/~H9096/IZP2010/ganttkuva.PNG)
