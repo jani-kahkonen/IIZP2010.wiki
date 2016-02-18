@@ -87,7 +87,7 @@ The project will be reviewed at regular intervals. These milestones are listed i
 
 ## 4.6 Plans, which supplements project plan
 
-Other relevant documents regarding this project are risk management plan, communication plan and requirement specifications. 
+Other relevant documents regarding this project are [risk management plan](Risk-management-plan), [communication plan](Communication-plan) and [requirement specifications](Requirement-specifications).
 
 ## 4.7 checking- and updating paragraph
 
