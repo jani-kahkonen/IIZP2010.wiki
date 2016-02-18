@@ -62,11 +62,13 @@ When the client is satisfied with the MockUp the group will start coding the gam
 
 ## 3.4 Project priority order
 
-1. Simplified game without extra functionality
-2. Simplified UI without extra functionality
-3. Database connection to the game.
-4. Login system
-5. High scores
+1. Game, basic UI and logic.
+2. Database.
+3. Game and database connection.
+4. User interface (Main menu).
+5. Game improvements (Difficulty levels).
+6. Login system.
+7. User interface improvements (High scores).
 
 # 4. Quality assurance
 
