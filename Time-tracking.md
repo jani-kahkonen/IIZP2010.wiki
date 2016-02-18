@@ -47,7 +47,7 @@
 | Sprint | Time | Assignments |
 |:----:|:----:|:----:|
 |S1 | 3h | Translated 3rd chapter of project plan and risk management plan |
-| S2 | 2 h | Translated Project Contract |
+| S2 | 2 h | Planning |
 | S3 | 2h | Translating Project Contract  |
 | S4 | 2h | Translation of the Project Contract Finished  |
 |  |  |  |
