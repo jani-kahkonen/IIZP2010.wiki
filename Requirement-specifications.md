@@ -187,24 +187,3 @@ Functions and implementation order
   * Game - March 2017
   * Login - March 2017
   * High score - April 2017
-
-
-### Prioritizing 
-
-## Standards and sources
-
-  * ISTQB
-  * IPMA
-  * etc..
-
-
-
-# Sources
-
-# Sources
-
-  * https://fi.wikipedia.org/wiki/Ohjelmiston_vaatimusm%C3%A4%C3%A4rittely
-
-* [Maamassa-Info palvelun vaatimusmäärittely](https://data.controla.fi/massainfo/)
-
-
