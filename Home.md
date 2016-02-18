@@ -13,7 +13,7 @@ Each group copies the wiki page into their own github repository.
 | [Introduction of the team](Introduction of the team) |  | | | |
 | [Timetable & Resources](projektin-aikataulu-ja-resurssointi) |  | | | |
 | [Project plan](Project plan) |  | | | |
-| [Communication plan](viestintasuunnitelma) | | | | |
+| [Communications plan](communications-plan) | | | | |
 | [Risk management plan](Risk-management-plan) | | | | |
 | [Project contract](projektisopimus) | | | | |
 | [Requirement specifications](Requirement-specifications) | | | | |
