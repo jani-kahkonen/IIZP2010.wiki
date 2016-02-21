@@ -69,7 +69,7 @@ When the client is satisfied with the MockUp the group will start coding the gam
 
 Every person in the group is estimated to work for 100 hours for this project to be finished. In the beginning of the project it was decided that every group would use the same 50€ for an hour rate to make the cost estimate. Group F has five members and all of them work the same 100 hours, that makes the total cost estimate for the work 25 000€. That only covers the work hours and not any other expenses the project would have.
 
-## 3.45GANTT chart
+## 3.5 GANTT chart
 
 ![](http://student.labranet.jamk.fi/~H9096/IZP2010/ganttkuva.PNG)
 
