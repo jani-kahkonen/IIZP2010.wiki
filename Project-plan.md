@@ -56,11 +56,15 @@ When the client is satisfied with the MockUp the group will start coding the gam
 | Testing | S10 | S15 |
 | End report | S15 | S16 |
 
-## 3.3 GANTT chart
+## 3.3 Workload and cost estimate
+
+Every person in the group is estimated to work for 100 hours for this project to be finished. In the beginning of the project it was decided that every group would use the same 50€ for an hour rate to make the cost estimate. Group F has five members and all of them work the same 100 hours, that makes the total cost estimate for the work 25 000€. That only covers the work hours and not any other expenses the project would have.
+
+## 3.4 GANTT chart
 
 ![](http://student.labranet.jamk.fi/~H9096/IZP2010/ganttkuva.PNG)
 
-## 3.4 Project priority order
+## 3.5 Project priority order
 
 1. Game, basic UI and logic.
 2. Database.
