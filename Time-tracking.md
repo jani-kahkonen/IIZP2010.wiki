@@ -17,9 +17,9 @@
 | S2 | 4 h | Planning the project |
 | S3 | 3 h | Ninjamock |
 | S4 | 4 h | Ninjamock |
+| S5 | 8 h | MockUp presentation, fixing documentations |
 |  |  |  |
-|  |  |  |
-| Total hours | 13/100 h | Approximate total time 100 h |
+| Total hours | 21/100 h | Approximate total time 100 h |
 
 ## Mikko Tella
 
