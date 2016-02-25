@@ -71,7 +71,7 @@ Every person in the group is estimated to work for 100 hours for this project to
 
 ## 3.5 GANTT chart
 
-![](http://student.labranet.jamk.fi/~H9096/IZP2010/ganttkuva2.PNG)
+![](http://student.labranet.jamk.fi/~H9096/IZP2010/ganttkuva.PNG)
 
 ## 3.6 Project priority order
 
