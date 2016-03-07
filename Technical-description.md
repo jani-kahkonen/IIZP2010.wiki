@@ -4,69 +4,66 @@ Version 1.0
 
 Public
 
-Vastuuhenkilö
 
 
 
 
+## Introduction
 
-## Johdatus
-
-Mitä tämä dokumentti käsittelee ?
-
+What is this document about?
 
 
-## Yleiskuvaus
+
+## General Description
 
 blaah blaah...
 
 
 
-## Käytetyt teknologiat
+## Used Technologies
 
-  * JAVA / Java Script ?
-  * HABA kieli
+  * PHP
+  * Java Script
   
 
 
 
-## Tärkeimmät tekniset ratkaisut
+## The most important technical solutions
 
-  * Kirjastot 
-  * Jipot ja kikat
+  * Libraries 
+  * Other 
 
 
   
 
-## Yleinen ohjelmsto arkkitehtuuri
+## General software architecture
 
-  * 
-  * Palvelut
+  * Services
   
 
-## Palvelujen/n rajapinnat (Interfaces)
+## Interfaces
 
  
-  * [Esimerkki elävästä elämästä](https://virkailija.opintopolku.fi/koodisto-service/swagger/index.html)
+  * [Example](https://virkailija.opintopolku.fi/koodisto-service/swagger/index.html)
 
 
 
   
-## Suoritysympäristön kuvaus
+## Runtime environment description
 
-  * Sijoittelunäkymä (Deployment diagram)
-
-
-## Tietokantakuvaukset
+  * Deployment diagram
 
 
-ER-kaavio
+## Database description
+
+
+ER-chart
 
 
 ## 
 
 
-## Testausympäristöt
+## Testing environments
 
 
 
