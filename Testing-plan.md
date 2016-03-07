@@ -54,22 +54,21 @@ lorem ipsum lorem ipsum lorem ipsum lorem ipsum lorem ipsum lorem ipsum lorem ip
 ### IDX
 
   * test
-  * 
+ 
 ### IDY
 
-  * test
-  * 
+  * test 
 
 ## Non-Functional Test Cases:
 
 ### IDX
 
   * test
-  * 
+ 
 ### IDY
 
   * test
-  * 
+ 
 
 
 
