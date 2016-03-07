@@ -131,6 +131,14 @@ https://ninjamock.com/s/BK4KS
 
 ![](http://student.labranet.jamk.fi/~H9575/IZP2010/usecase.png)
 
+### Login
+
+  * User can login to the game using their Facebook or Twitter accounts.
+  * If the user information is wrong, the user can try again. 
+
+### Logout
+
+  * User can logout from the game 
 
 ## Risks
 
