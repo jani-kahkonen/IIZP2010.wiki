@@ -36,11 +36,10 @@ lorem ipsum lorem ipsum lorem ipsum lorem ipsum lorem ipsum lorem ipsum lorem ip
 ### IDX
 
   * test
-  * 
+
 ### IDY
 
   * test
-  * 
   
 
 
