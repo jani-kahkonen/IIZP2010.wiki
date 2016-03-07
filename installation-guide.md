@@ -11,3 +11,5 @@ This game is meat for example to nurses, doctors, apothecary, pharmacist and oth
 Game should work in computers and mobile phones.
 
 # 1.4 Instructions outline
+
+Chapter 3 is recommend for beginners. Chapter 4 is for professional users. In chapter 5 there is bugs and shortage. In chapter 6 there is troubleshooting.
