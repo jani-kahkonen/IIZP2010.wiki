@@ -1,37 +1,37 @@
-## XYZ-palvelun yleistestisuunnitelma  DRAFT/Place Holder
+## Testing Plan for Drug ID  DRAFT/Place Holder
 
 
 
 
-### Versio numero XXXX
+### Version Number 1.0
 
 
-## Yleiskuvaus
+## Overall Description
 
 
-### Testikohde:
+### Test Subject:
 
 lorem ipsum lorem ipsum lorem ipsum lorem ipsum lorem ipsum lorem ipsum lorem ipsum lorem ipsum lorem ipsum lorem ipsum lorem ipsum lorem ipsum lorem ipsum lorem ipsum lorem ipsum lorem ipsum lorem ipsum lorem ipsum lorem ipsum lorem ipsum lorem ipsum lorem ipsum lorem ipsum lorem ipsum lorem ipsum lorem ipsum lorem ipsum lorem ipsum lorem ipsum lorem ipsum lorem ipsum lorem ipsum 
 
 
-### Käytettävät resurssit:
+### Usable Resources:
 
 lorem ipsum lorem ipsum lorem ipsum lorem ipsum lorem ipsum lorem ipsum lorem ipsum lorem ipsum lorem ipsum lorem ipsum lorem ipsum lorem ipsum lorem ipsum lorem ipsum lorem ipsum lorem ipsum lorem ipsum lorem ipsum lorem ipsum lorem ipsum lorem ipsum lorem ipsum lorem ipsum lorem ipsum 
 
 
-### Valittu testausstrategia:
+### Chosen Testing Strategy:
 
 lorem ipsum lorem ipsum lorem ipsum lorem ipsum lorem ipsum lorem ipsum lorem ipsum lorem ipsum lorem ipsum lorem ipsum lorem ipsum lorem ipsum lorem ipsum lorem ipsum lorem ipsum lorem ipsum 
 
-### Totetutetut Testaustasot:
+### Implemented Testing Levels:
 
 lorem ipsum lorem ipsum lorem ipsum lorem ipsum lorem ipsum lorem ipsum lorem ipsum lorem ipsum lorem ipsum lorem ipsum lorem ipsum lorem ipsum lorem ipsum lorem ipsum lorem ipsum lorem ipsum 
 
 
-# Hyväksyntätestitapaukset (Acceptance Use Cases)
+# Acceptance Use Cases
 
 
-## Testitapaukset:
+## Test Cases:
 
 ### IDX
 
@@ -45,22 +45,11 @@ lorem ipsum lorem ipsum lorem ipsum lorem ipsum lorem ipsum lorem ipsum lorem ip
 
 
 
-## Järjestelmätestit (System Test Cases)
+## System Test Cases
 
 
 
-## Toiminnnalliset testitapaukset:
-
-### IDX
-
-  * test
-  * 
-### IDY
-
-  * test
-  * 
-
-## Ei-Toiminnnalliset testitapaukset:
+## Functional Test Cases:
 
 ### IDX
 
@@ -71,9 +60,20 @@ lorem ipsum lorem ipsum lorem ipsum lorem ipsum lorem ipsum lorem ipsum lorem ip
   * test
   * 
 
+## Non-Functional Test Cases:
+
+### IDX
+
+  * test
+  * 
+### IDY
+
+  * test
+  * 
 
 
-## Yksikkötestit (Unit Testing)
+
+## Unit Testing
 
 
 
