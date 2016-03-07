@@ -134,16 +134,7 @@ https://ninjamock.com/s/BK4KS
 
 ## Risks
 
-   * Identify the risks about the service/sofware.
-   * [Risk management](https://fi.wikipedia.org/wiki/Riskienhallinta)
-
-| Requirement ID | Description | Type | Priority | 
-|:-----:|:-----:|:-----:|:-----:|
-|RISK001| Login service is unavailable | Functional | P1 |
-|RISK002| Can't load information from the database | Database | P1 |
-|RISK003| The questions aren't randomizing properly | Coding | P3 |
-
-  * How to read the chart: P1 = Very important, P3 = Essential, P5 = Trivial
+The possible risks are listed in the [risk management plan](Risk-management-plan).
 
 ## Functional Requirements
 
