@@ -187,6 +187,6 @@ Sometimes it can feel like that: [Release Plan](https://wiki.documentfoundation.
 
 Functions and implementation order
 
-  * Game - March 2017
-  * Login - March 2017
-  * High score - April 2017
+  * Game - March 2016
+  * Login - March 2016
+  * High score - April 2016
