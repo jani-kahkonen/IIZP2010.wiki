@@ -18,7 +18,8 @@
 | S3 | 3 h | Ninjamock |
 | S4 | 4 h | Ninjamock |
 | S5 | 8 h | MockUp presentation, fixing documentations |
-|  |  |  |
+| S6 | 6 h | Project contract |
+| S7 | 50 h | Game UI |
 | Total hours | 21/100 h | Approximate total time 100 h |
 
 ## Mikko Tella
