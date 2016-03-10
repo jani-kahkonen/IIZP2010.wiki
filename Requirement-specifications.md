@@ -129,7 +129,7 @@ https://ninjamock.com/s/BK4KS
 
 ### The most important use cases in a picture
 
-![](http://student.labranet.jamk.fi/~H9575/IZP2010/usecase2.png)
+![](http://student.labranet.jamk.fi/~H9575/IZP2010/usecase.png)
 
 ### Login
 
