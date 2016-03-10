@@ -68,7 +68,7 @@ People interested in the software.
 
 ## Customer journey map
 
-![](http://student.labranet.jamk.fi/~H9575/IZP2010/customerjourney.png)
+![](http://student.labranet.jamk.fi/~H9575/IZP2010/customerjourney2.png)
 
 ## Customer Profiles
 
@@ -129,7 +129,7 @@ https://ninjamock.com/s/BK4KS
 
 ### The most important use cases in a picture
 
-![](http://student.labranet.jamk.fi/~H9575/IZP2010/usecase.png)
+![](http://student.labranet.jamk.fi/~H9575/IZP2010/usecase2.png)
 
 ### Login
 
