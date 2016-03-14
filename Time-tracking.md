@@ -34,9 +34,9 @@
 | S3 | 2h | E-mail to testers |
 | S4 | 2h | Finalizing the communications plan |
 | S5 | 2h | Group roles |
+| S8 | 2h | Planning |
 |  |  |  |
-|  |  |  |
-| Total hours | 13/100 h | Approximate total time 100 h |
+| Total hours | 15/100 h | Approximate total time 100 h |
 
 ## Simo Salonen
 
