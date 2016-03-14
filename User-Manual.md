@@ -4,7 +4,7 @@ In this game you will learn different medicines. It will help you remember prope
 
 # 1.2 Users
 
-This game is meat for example to nurses, doctors, apothecary, pharmacist and other students.
+This game is meant for example to nurses, doctors, apothecary, pharmacist and other students.
 
 # 1.3 Portability
 
