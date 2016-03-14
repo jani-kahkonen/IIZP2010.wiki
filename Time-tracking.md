@@ -9,7 +9,7 @@
 | S5 | 8 h | MockUp presentation, fixing documentations |
 | S6 | 6 h | Project contract |
 | S7 | 2 h | Fixing documents |
-| S8 | 5 h | Technical documentation |
+| S8 | 6 h | Fixing documents, Starting technical documents |
 | Total hours | 41/100 h | Approximate total time 100 h |
 
 ## Jani Kähkönen
