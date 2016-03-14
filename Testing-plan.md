@@ -1,9 +1,9 @@
-## Testing Plan for Drug ID  DRAFT/Place Holder
+## Testing Plan for Drug ID -game
 
 
 
 
-### Version Number 1.0
+Version 1.0
 
 
 ## General Description
