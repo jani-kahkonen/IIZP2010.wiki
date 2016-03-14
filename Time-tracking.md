@@ -7,6 +7,7 @@
 | S3 | 6 h | Gantt chart, Requirement specifications |
 | S4 | 4 h | Project plan |
 | S5 | 8 h | MockUp presentation, fixing documentations |
+| S6 | 6 h | Project contract |
 | Total hours | 28/100 h | Approximate total time 100 h |
 
 ## Jani Kähkönen
