@@ -1,8 +1,10 @@
 ![](http://student.labranet.jamk.fi/~H9281/kuvat/Tietokanta%20uml%20malli.png)
 
-178.62.246.71
-root
-KallePossu39v
+IP:178.62.246.71
+
+user:root
+
+pass:KallePossu39v
 
 ^^
 
