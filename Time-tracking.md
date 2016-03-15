@@ -22,8 +22,9 @@
 | S4 | 4 h | Ninjamock |
 | S5 | 8 h | MockUp presentation, fixing documentations |
 | S6 | 6 h | Project contract |
-| S7 | 50 h | Game UI |
-| Total hours | 77/100 h | Approximate total time 100 h |
+| S7 | 50 h | Game (Javascript) |
+| S8 | 15 h | Game Menu/Login (PHP) |
+| Total hours | 92/100 h | Approximate total time 100 h |
 
 ## Mikko Tella
 
