@@ -67,7 +67,7 @@
 | S5 | 4h | Meeting with database handlers and group talk |
 | S6 | 6h | Project Contract |
 | S8 | 3h | Handling Database |
-| S9 |  |  |
-| Total hours | 22/100 h | Approximate total time 100 h |
+| S9 | 3h | Editing CSS files |
+| Total hours | 25/100 h | Approximate total time 100 h |
 
 
