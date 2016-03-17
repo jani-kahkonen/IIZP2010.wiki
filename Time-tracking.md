@@ -36,8 +36,14 @@
 | S4 | 2h | Finalizing the communications plan |
 | S5 | 2h | Group roles |
 | S8 | 2h | Planning |
+| S9 | 5h | CSS study, Group meeting notice written |
 |  |  |  |
-| Total hours | 15/100 h | Approximate total time 100 h |
+|  |  |  |
+|  |  |  |
+|  |  |  |
+|  |  |  |
+|  |  |  |
+| Total hours | 20/100 h | Approximate total time 100 h |
 
 ## Simo Salonen
 
