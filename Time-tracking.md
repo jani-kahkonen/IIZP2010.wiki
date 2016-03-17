@@ -61,10 +61,13 @@
 | Sprint | Time | Assignments |
 |:----:|:----:|:----:|
 |S1 | 3h | Translated 3rd chapter of project plan and risk management plan |
-| S2 | 2 h | Planning |
+| S2 | 2h | Planning |
 | S3 | 2h | Translating Project Contract  |
 | S4 | 2h | Translation of the Project Contract Finished  |
-|  |  |  |
-| Total hours | 9/100 h | Approximate total time 100 h |
+| S5 | 4h | Meeting with database handlers and group talk |
+| S6 | 6h | Project Contract |
+| S8 | 3h | Handling Database |
+| S9 |  |  |
+| Total hours | 22/100 h | Approximate total time 100 h |
 
 
