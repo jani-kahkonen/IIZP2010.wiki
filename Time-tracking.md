@@ -18,13 +18,13 @@
 |:----:|:----:|:----:|
 | S1 | 2 h | Translating documents |
 | S2 | 4 h | Planning (game) |
-| S3 | 3 h | Ninjamock |
-| S4 | 4 h | Ninjamock |
+| S3 | 3 h | MockUp designing |
+| S4 | 4 h | MockUp designing |
 | S5 | 8 h | MockUp presentation, fixing documentations |
 | S6 | 6 h | Project contract |
 | S7 | 50 h | Game (Javascript) |
-| S8 | 15 h | Game: menu/login (PHP) |
-| S9 | 10 h | Game: database (SQL) |
+| S8 | 15 h | Game menu/login (PHP) |
+| S9 | 10 h | Game database (SQL) |
 | Total hours | 102/100 h | Approximate total time 100 h |
 
 ## Mikko Tella
