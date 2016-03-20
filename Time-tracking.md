@@ -23,8 +23,9 @@
 | S5 | 8 h | MockUp presentation, fixing documentations |
 | S6 | 6 h | Project contract |
 | S7 | 50 h | Game (Javascript) |
-| S8 | 15 h | Game Menu/Login (PHP) |
-| Total hours | 92/100 h | Approximate total time 100 h |
+| S8 | 15 h | Game: menu/login (PHP) |
+| S9 | 10 h | Game: database (SQL) |
+| Total hours | 102/100 h | Approximate total time 100 h |
 
 ## Mikko Tella
 
