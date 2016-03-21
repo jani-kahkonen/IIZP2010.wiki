@@ -1,4 +1,4 @@
-## Testing Plan for Drug ID -game
+## Test Plan for Drug ID -game
 
 
 
