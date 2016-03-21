@@ -30,4 +30,6 @@ In game you need face book, password, this user manual. You also need a computer
 
 # 3.2 Required starting information
 
+You will need basic gaming or program using skills. Maybe some logic is also useful.
+
 
