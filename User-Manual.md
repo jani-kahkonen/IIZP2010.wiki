@@ -8,7 +8,7 @@ In this game you will learn different medicines. It will help you remember prope
 
 # 1.2 Users
 
-This game is meant for example to nurses, doctors, apothecary, pharmacist and other students.
+This student game is meant for example to nurses, doctors, apothecary, pharmacist and other students.
 
 # 1.3 Portability
 
@@ -18,6 +18,8 @@ Game should work in computers and mobile phones.
 
 In Chapter 2 there is initalization. Chapter 3 is recommend for beginners. Chapter 4 is for professional users. In chapter 5 there is bugs and shortage. In chapter 6 there is troubleshooting. In chapter 7 there is extra information. In chapter 8 there is glossary.
 
-# INSTALLAtION, INTRODUCTION AND UNINSTALLATION
+# INSTALLATION, INTRODUCTION AND UNINSTALLATION
+
+To start game you need to make password and use it.
 
 
