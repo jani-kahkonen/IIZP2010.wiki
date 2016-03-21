@@ -1,3 +1,7 @@
+# INTRODUCTION
+
+This is version 1.0.
+
 # 1.1 Purpose
 
 In this game you will learn different medicines. It will help you remember properties of medicines. There is different degrees of difficulty.
@@ -12,4 +16,4 @@ Game should work in computers and mobile phones.
 
 # 1.4 Instructions outline
 
-Chapter 3 is recommend for beginners. Chapter 4 is for professional users. In chapter 5 there is bugs and shortage. In chapter 6 there is troubleshooting.
+In Chapter 2 there is installation, introduction and uninstallation. Chapter 3 is recommend for beginners. Chapter 4 is for professional users. In chapter 5 there is bugs and shortage. In chapter 6 there is troubleshooting. In chapter 7 there is extra information.
