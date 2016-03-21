@@ -29,7 +29,7 @@ The Drug ID -game is a web application. Therefore the team will need all kinds o
 
 ### Organizing and reporting
 
-The development team will test the game as its being developed. Once the team deems the game ready, functional testing will begin with appointed testers. Results will be reported in future documents.
+The development team will test the game as its being developed. Once the team deems the game ready, functional testing will begin with appointed testers. Results will be reported in this wiki.
 
 
 ### Test cases and criteria
