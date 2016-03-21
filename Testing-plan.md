@@ -35,7 +35,7 @@ The development team will test the game as its being developed. Once the team de
 ### Toimintojen testitapaukset ja hyväksymiskriteerit
 
 | Test.Obj | condition | Action | Result |
-|:----:|:----:|:----:|
+|:----:|:----:|:----:|:----:|
 |  |  |  |  |
 |  |  |  |  |
 |  |  |  |  |
