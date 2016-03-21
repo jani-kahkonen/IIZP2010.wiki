@@ -132,16 +132,44 @@ https://ninjamock.com/s/BK4KS
 
 ### Login
 
-  * User can login to the game using their Facebook account.
-  * If the user information is wrong, the user can try again. 
+  * User can login to the game using their Facebook account
+  * If the user information is wrong, the user can try again
 
 ### Logout
 
-  * User can logout from the game and Facebook.
+  * User logs out from the game and Facebook
+
+### Menu
+
+  * User can start to play the game
+  * User can go view the high scores
+  * User can go view the instructions for the game
+  * User can logout from the game
+
+### Info
+
+  * User can view instructions on how to play the game
+  * User can return to main menu
 
 ### Play game
 
-  *
+  * User chooses from three different difficulties or return to main menu
+  * After difficulty level is chosen the user gets to a game screen
+  * User arranges information about different drugs in the correct order
+    + The amount of information on the screen depends on the difficulty level
+    + User has to get the information in the correct order before the timer runs out
+  * When the game round is done, either by winning or losing, the user gets to a score screen
+
+### Score
+
+  * If the user got the information in the correct order in time they see their current score and can either continue playing or return to main menu
+    + If the user chooses to continue, they go to the game screen with new pieces of information
+  * If the timer ran out the user sees their total score and can return to main menu
+
+### High score
+
+  * User can view the top five players scores
+  * User can return to main menu
 
 ## Risks
 
