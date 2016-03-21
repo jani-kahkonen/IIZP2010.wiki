@@ -11,7 +11,7 @@ Version 1.0
 
 ### Test Subject:
 
-A drug game developed by Group F of the IZP2010 course.
+A drug identification game developed by Group F of the IZP2010 course. 
 
 
 ### Usable Resources:
