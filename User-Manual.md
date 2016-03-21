@@ -1,4 +1,4 @@
-# INTRODUCTION
+# 1 INTRODUCTION
 
 This is version 1.0.
 
@@ -12,16 +12,22 @@ This student game is meant for example to nurses, doctors, apothecary, pharmacis
 
 # 1.3 Portability
 
-Game should work in computers and mobile phones.
+Game should work in computers and mobile phones. Face book is also required.
 
 # 1.4 Instructions outline
 
 In Chapter 2 there is initalization. Chapter 3 is recommend for beginners. Chapter 4 is for professional users. In chapter 5 there is bugs and shortage. In chapter 6 there is troubleshooting. In chapter 7 there is extra information. In chapter 8 there is glossary.
 
-# INSTALLATION, INTRODUCTION AND UNINSTALLATION
+#  2 INSTALLATION, INTRODUCTION AND UNINSTALLATION
 
 To start game you need to make password and use it. This game works int internet, so you don't have to install or uninstall it. It doesn't also take any hard disk space.
 
-# STARTING OF USING
+# 3 STARTING OF USING
+
+# 3.1 Required material
+
+In game you need face book, password, this user manual. You also need a computer or a mobile phone.
+
+# 3.2 Required starting information
 
 
