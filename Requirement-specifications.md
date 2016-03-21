@@ -42,8 +42,8 @@ The supplier for the software is the Group F from the systems project class IZP2
 | Translating documents | 11.1.2016 | 1.2.2016 |
 | Customer profile meetings | 28.1.2016 | 28.1.2016 |
 | MockUp presentation | 15.2.2016 | 15.2.2016 |
-|  |  |  |
-|  |  |  |
+| Project contract signing | 22.2.2016 | 22.2.2016 |
+| Meeting with the client | 24.3.2016 | 24.3.2016 |
 
 ## Stakeholders and customers for service/software 
 
