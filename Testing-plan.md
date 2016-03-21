@@ -7,31 +7,25 @@ Version 1.0
 
 
 ## General Description
-
+This is the test plan for the drug identification game project. The Drug ID -game is a web based application developed for nursing students and is executed as a part of the IZP2010 course. 
 
 ### Test Subject:
-
-A drug identification game developed by Group F of the IZP2010 course. 
+The system's core logic is the main funcion to be tested and most of the focus will be on this. Because the testing will happen through the UI, it is certain that all of the components will be tested thoroughly. 
 
 
 ### Usable Resources:
 
-Project space 322b with four computers and two testers assigned to the team by Matti Mieskolainen.
+Project space 322b with four computers. Once the actual testing phase begins two testers assigned to the team by Matti Mieskolainen will be contacted and used as a test group.
 
 
 ### Chosen Testing Strategy:
-The team is going to do a lot of unit testing as the project goes along. Our Developers will test individual parts of the application to verify that they work as expected. Integration testing is also done by the team before the actual functional tests start with testers appointed to us by Matti Mieskolainen.
 
+The game is developed and tested simultaneously. Once every component works as intended, we will start funcional tests with our appointed testers.
 
 ### Implemented Testing Levels:
 
 Unit testing -> integration testing -> funcional testing.
 
-
-# Acceptance Use Cases
-
-
-## Test Cases:
 
 ### IDX
 
