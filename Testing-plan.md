@@ -20,7 +20,7 @@ Project space 322b with four computers. Once the actual testing phase begins two
 
 ### Chosen Testing Strategy:
 
-The game is developed and tested simultaneously. Once every component works as intended, we will start funcional tests with our appointed testers.
+The game is developed and tested simultaneously. Once every component works as intended, funcional tests will begin with our appointed testers.
 
 
 ### Testing environment
