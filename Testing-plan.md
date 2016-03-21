@@ -32,11 +32,11 @@ The Drug ID -game is a web application. Therefore the team will need all kinds o
 The development team will test the game as its being developed. Once the team deems the game ready, functional testing will begin with appointed testers. Results will be reported in future documents.
 
 
-### Toimintojen testitapaukset ja hyväksymiskriteerit
+### Test cases and criteria
 
 | Test.Obj | condition | Action | Result |
 |:----:|:----:|:----:|:----:|
-|  |  |  |  |
+| Login | User logs in using facebook | 1. User miss spells his user name and password 2. User presses login button | fail notification |
 |  |  |  |  |
 |  |  |  |  |
 
