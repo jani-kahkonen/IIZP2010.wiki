@@ -11,17 +11,18 @@ Version 1.0
 
 ### Test Subject:
 
-lorem ipsum lorem ipsum lorem ipsum lorem ipsum lorem ipsum lorem ipsum lorem ipsum lorem ipsum lorem ipsum lorem ipsum lorem ipsum lorem ipsum lorem ipsum lorem ipsum lorem ipsum lorem ipsum lorem ipsum lorem ipsum lorem ipsum lorem ipsum lorem ipsum lorem ipsum lorem ipsum lorem ipsum lorem ipsum lorem ipsum lorem ipsum lorem ipsum lorem ipsum lorem ipsum lorem ipsum lorem ipsum 
+A drug game developed by Group F of the IZP2010 course.
 
 
 ### Usable Resources:
 
-lorem ipsum lorem ipsum lorem ipsum lorem ipsum lorem ipsum lorem ipsum lorem ipsum lorem ipsum lorem ipsum lorem ipsum lorem ipsum lorem ipsum lorem ipsum lorem ipsum lorem ipsum lorem ipsum lorem ipsum lorem ipsum lorem ipsum lorem ipsum lorem ipsum lorem ipsum lorem ipsum lorem ipsum 
+Project space 322b with four computers and two testers assigned to the team by Matti Mieskolainen.
 
 
 ### Chosen Testing Strategy:
+The team is going to do a lot of unit tests as the project goes along. Our Developers will test individual parts of the application to verify that they work as expected. Integration testing is also done by the team before the actual functional tests start with the testers appointed to us by Matti Mieskolainen.
 
-lorem ipsum lorem ipsum lorem ipsum lorem ipsum lorem ipsum lorem ipsum lorem ipsum lorem ipsum lorem ipsum lorem ipsum lorem ipsum lorem ipsum lorem ipsum lorem ipsum lorem ipsum lorem ipsum 
+Additionally 
 
 ### Implemented Testing Levels:
 
