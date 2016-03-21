@@ -38,7 +38,7 @@ The development team will test the game as its being developed. Once the team de
 |:----:|:----:|:----:|:----:|
 | Login | User logs in using facebook | 1. User miss spells his user name and password 2. User presses login button | fail notification |
 | Login | User logs in using facebook | 1. User writes correct account name and password 2. User presses login button | Game menu is displayed |
-| Core logic | User is playing the game | User fails to align the pieces in the time allotted | high score is displayed |
+| Core logic | User is playing the game | User fails to align the pieces in the time allotted | High score is displayed |
 
 
 ### Testing of non-functional components
