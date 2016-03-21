@@ -22,10 +22,6 @@ Project space 322b with four computers. Once the actual testing phase begins two
 
 The game is developed and tested simultaneously. Once every component works as intended, we will start funcional tests with our appointed testers.
 
-### Implemented Testing Levels:
-
-Unit testing -> integration testing -> funcional testing.
-
 
 ### Testing environment
 
@@ -36,34 +32,10 @@ The Drug ID -game is a web application. Therefore the team will need all kinds o
 The development team will test the game as its being developed. Once the team deems the game ready, functional testing will begin with appointed testers. Results will be reported in future documents.
 
 
-## System Test Cases
+## Testing of non-functional components
 
+Testing of non-functional components (performance, usability, dependancy) will be done throughout the project.
 
-
-## Functional Test Cases:
-
-### IDX
-
-  * test
- 
-### IDY
-
-  * test 
-
-## Non-Functional Test Cases:
-
-### IDX
-
-  * test
- 
-### IDY
-
-  * test
- 
-
-
-
-## Unit Testing
 
 
 
