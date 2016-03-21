@@ -27,15 +27,13 @@ The game is developed and tested simultaneously. Once every component works as i
 Unit testing -> integration testing -> funcional testing.
 
 
-### IDX
+### Testing environment
 
-  * test
+The Drug ID -game is a web application. Therefore the team will need all kinds of tablets and mobile phones as well as laptops and desktops with different resolutions. The game has to work on all web browsers as well as all operating systems and mobile devices.
 
-### IDY
+### Organizing and reporting
 
-  * test
-  
-
+The development team will test the game as its being developed. Once the team deems the game ready, functional testing will begin with appointed testers. Results will be reported in future documents.
 
 
 ## System Test Cases
