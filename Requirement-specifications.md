@@ -99,7 +99,6 @@ Different sections of the software
 ### Login
 
   * Facebook
-  * Twitter
 
 ### Main menu
 
@@ -114,7 +113,7 @@ Different sections of the software
 
 ### Difficulty levels
 
-  * Four different difficulties
+  * Three different difficulties
 
 ### Game screen
 
@@ -133,12 +132,16 @@ https://ninjamock.com/s/BK4KS
 
 ### Login
 
-  * User can login to the game using their Facebook or Twitter accounts.
+  * User can login to the game using their Facebook account.
   * If the user information is wrong, the user can try again. 
 
 ### Logout
 
-  * User can logout from the game 
+  * User can logout from the game and Facebook.
+
+### Play game
+
+  *
 
 ## Risks
 
