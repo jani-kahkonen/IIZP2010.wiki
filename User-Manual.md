@@ -16,4 +16,8 @@ Game should work in computers and mobile phones.
 
 # 1.4 Instructions outline
 
-In Chapter 2 there is installation, introduction and uninstallation. Chapter 3 is recommend for beginners. Chapter 4 is for professional users. In chapter 5 there is bugs and shortage. In chapter 6 there is troubleshooting. In chapter 7 there is extra information.
+In Chapter 2 there is initalization. Chapter 3 is recommend for beginners. Chapter 4 is for professional users. In chapter 5 there is bugs and shortage. In chapter 6 there is troubleshooting. In chapter 7 there is extra information. In chapter 8 there is glossary.
+
+# INSTALLAtION, INTRODUCTION AND UNINSTALLATION
+
+
