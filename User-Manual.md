@@ -22,4 +22,6 @@ In Chapter 2 there is initalization. Chapter 3 is recommend for beginners. Chapt
 
 To start game you need to make password and use it. This game works int internet, so you don't have to install or uninstall it. It doesn't also take any hard disk space.
 
+# STARTING OF USING
+
 
