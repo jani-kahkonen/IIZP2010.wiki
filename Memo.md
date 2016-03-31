@@ -28,10 +28,10 @@ Demo showing from now on:
 Tuula commented on the colorscheme.
 
 
-Tuula asked about the number of guestions: 100 was agreed upon for now.
+Tuula asked about the number of guestions: The team will come up with the best possible solution for this.
 
 
-Mathematical questions are lacking from the game. Other groups will be consulted on this..
+Mathematical questions are lacking from the game. Other groups will be consulted on this...
 
 
 Niilo had an idea about a door in the UI...
