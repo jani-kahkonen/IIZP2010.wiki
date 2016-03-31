@@ -19,7 +19,7 @@ Agenda approved
 Matti asked about Gant chart: 
 
 
-Matti came up with a point about testing: It has to be written out better not just: Testing begins.
+Matti came up with a point about the testing plan: It has to be written out better not just: Testing begins.
 
 
 Demo showing from now on:
