@@ -29,7 +29,8 @@ Facebook login service
 
 ## Interfaces
 
- 
+  * User interface - the keyboard, mouse, menus of a computer system. The user interface allows the user to communicate with the operating system.
+  * Software interface - the languages and codes that the applications use to communicate with each other and with the hardware.
   * [Example](https://virkailija.opintopolku.fi/koodisto-service/swagger/index.html)
 
 
