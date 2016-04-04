@@ -43,7 +43,7 @@ You need mouse in this program.
 # Using system
 
 First you have to log in to game in facebook. In main menu you can choose new game or highscores or logout.
-Finally, there is most important think, game itself. There is four green block vertically. Two medicine and two brand. You must put one medicine to touch its own brand. You can change place of two blocks, by clicking both of them. There is about 30 second time. Sometimes combination is already right and only one click is needed. Then you can choose to continue or exit to main menu. If you answer is right you get one score. You can click many time to find right combination.
+Finally, there is most important think, game itself. There is four green block vertically. Two medicine and two brand. You must put one medicine to touch its own brand. You can change place of two blocks, by clicking both of them. There is about 30 second time. Sometimes combination is already right and only one click is needed. Then you can choose to continue or exit to main menu. If you answer is right you get one score. You can click many time to find right combination. Blocks will flash light green, when you click them.
 
 
 
