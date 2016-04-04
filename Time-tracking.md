@@ -42,12 +42,12 @@
 | S8 | 2h | Planning |
 | S9 | 5h | CSS study, Group meeting notice written |
 | S10 | 5h | Test plan written |
+| S12 | 5h | Testing, Documentation |
 |  |  |  |
 |  |  |  |
 |  |  |  |
 |  |  |  |
-|  |  |  |
-| Total hours | 25/100 h | Approximate total time 100 h |
+| Total hours | 30/100 h | Approximate total time 100 h |
 
 ## Simo Salonen
 
