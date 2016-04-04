@@ -40,6 +40,12 @@ You need to how to use internet in computer or in mobile phone.
 
 You need mouse in this program.
 
+# Using system
+
+First toy have to log in to game in facebook. In main menu you can choose new game or highscores or logout.
+Finaly, there is most important think, game itself. There is four green block vertically. Two medicine and two brand. You must match one medicine to its own brand. There is about 30 second time. Sometimes combination is already right and only one click is needed. 
+
+
 
 
 
