@@ -36,14 +36,14 @@ You will need basic gaming or program using skills. Maybe some logic is also use
 
 You need to how to use internet in computer or in mobile phone.
 
-# 3.4 Basic skilss of using
+# 3.4 Basic skils of using
 
 You need mouse in this program.
 
 # Using system
 
 First toy have to log in to game in facebook. In main menu you can choose new game or highscores or logout.
-Finaly, there is most important think, game itself. There is four green block vertically. Two medicine and two brand. You must match one medicine to its own brand. There is about 30 second time. Sometimes combination is already right and only one click is needed. 
+Finaly, there is most important think, game itself. There is four green block vertically. Two medicine and two brand. You must match one medicine to its own brand. There is about 30 second time. Sometimes combination is already right and only one click is needed. Then you can choose to continue or exit to main menu. If you answer is right you get point. You can click many time to find right combination.
 
 
 
