@@ -29,7 +29,7 @@ Facebook login service
 
 ## Interfaces
 
-  * User interface - the keyboard, mouse, menus of a computer system. The user interface allows the user to communicate with the operating system.
+  * User interface - User types in their Facebook login information to login to the game. Rest of the games functions are accessed using a mouse when played on a computer or a touchscreen when played on a mobile device. Different menus open when the user clicks on them. In the game mode the user swaps pieces of information by first clicking on the piece they want to move and then click on the other piece they want to swap it with.
   * Software interface - the languages and codes that the applications use to communicate with each other and with the hardware.
   * [Example](https://virkailija.opintopolku.fi/koodisto-service/swagger/index.html)
 
@@ -38,7 +38,7 @@ Facebook login service
   
 ## Runtime environment description
 
-  * Deployment diagram
+  * The game is running from the Heroku cloud application platform.
 
 
 ## Database description
