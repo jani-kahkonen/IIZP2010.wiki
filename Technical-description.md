@@ -38,7 +38,7 @@ Facebook login service
   
 ## Runtime environment description
 
-  * The game is running from the Heroku cloud application platform.
+  * The game is running from the Heroku cloud application platform. The high score list is kept on JAMK's Student server.
 
 
 ## Database description
@@ -50,8 +50,4 @@ Facebook login service
 
 ## Testing environments
 
-
-
-
-
-TBD
+The game is tested on different devices and operating systems. Testing with a computer is done on Windows 7 and Windows 10 operating systems with different browsers, including Chrome, Edge, Firefox and Opera. On mobile devices the the game is tested on IOS and Android operating systems and on Windows Phone.
