@@ -16,7 +16,7 @@ Game should work in computers and mobile phones. Face book is also required.
 
 # 1.4 Instructions outline
 
-In Chapter 2 there is initalization. Chapter 3 is recommend for beginners. Chapter 4 is for professional users. In chapter 5 there is bugs and shortage. In chapter 6 there is troubleshooting. In chapter 7 there is extra information. In chapter 8 there is glossary.
+In Chapter 2 there is initialization. Chapter 3 is recommend for beginners. Chapter 4 is for professional users. In chapter 5 there is bugs and shortage. In chapter 6 there is troubleshooting. In chapter 7 there is extra information. In chapter 8 there is glossary.
 
 #  2 INSTALLATION, INTRODUCTION AND UNINSTALLATION
 
@@ -36,14 +36,14 @@ You will need basic gaming or program using skills. Maybe some logic is also use
 
 You need to how to use internet in computer or in mobile phone.
 
-# 3.4 Basic skils of using
+# 3.4 Basic skills of using
 
 You need mouse in this program.
 
 # Using system
 
 First you have to log in to game in facebook. In main menu you can choose new game or highscores or logout.
-Finaly, there is most important think, game itself. There is four green block vertically. Two medicine and two brand. You must put one medicine to touch its own brand. You can change place of two blocks, by clicking both of them. There is about 30 second time. Sometimes combination is already right and only one click is needed. Then you can choose to continue or exit to main menu. If you answer is right you get point. You can click many time to find right combination.
+Finally, there is most important think, game itself. There is four green block vertically. Two medicine and two brand. You must put one medicine to touch its own brand. You can change place of two blocks, by clicking both of them. There is about 30 second time. Sometimes combination is already right and only one click is needed. Then you can choose to continue or exit to main menu. If you answer is right you get one score. You can click many time to find right combination.
 
 
 
