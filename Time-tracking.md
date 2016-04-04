@@ -10,8 +10,10 @@
 | S6 | 6 h | Project contract |
 | S7 | 4 h | Fixing documents |
 | S8 | 6 h | Fixing documents, Starting technical documents |
-| S9 | 6 h | Making the meeting presentation, testing |
-| Total hours | 50/100 h | Approximate total time 100 h |
+| S9 | 8 h | Making the meeting presentation, testing |
+| S10 | 8 h | Presentation, Meeting |
+| S11 | 4 h | Documentation, Testing |
+| Total hours | 64/100 h | Approximate total time 100 h |
 
 ## Jani Kähkönen
 
@@ -71,5 +73,4 @@
 | S8 | 3h | Handling Database |
 | S9 | 3h | Editing CSS files |
 | Total hours | 25/100 h | Approximate total time 100 h |
-
 
