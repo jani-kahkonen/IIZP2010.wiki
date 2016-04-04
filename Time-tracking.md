@@ -5,15 +5,15 @@
 | S1 | 5 h | Translating documents |
 | S2 | 5 h | Translating documents, planning |
 | S3 | 6 h | Gantt chart, Requirement specifications |
-| S4 | 4 h | Project plan |
+| S4 | 5 h | Project plan |
 | S5 | 8 h | MockUp presentation, fixing documentations |
 | S6 | 6 h | Project contract |
 | S7 | 4 h | Fixing documents |
 | S8 | 6 h | Fixing documents, Starting technical documents |
 | S9 | 8 h | Making the meeting presentation, testing |
-| S10 | 8 h | Presentation, Meeting |
-| S11 | 4 h | Documentation, Testing |
-| Total hours | 64/100 h | Approximate total time 100 h |
+| S10 | 8 h | Presentation, meeting |
+| S11 | 4 h | Documentation, testing |
+| Total hours | 65/100 h | Approximate total time 100 h |
 
 ## Jani Kähkönen
 
