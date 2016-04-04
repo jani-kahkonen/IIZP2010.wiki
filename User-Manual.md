@@ -32,4 +32,14 @@ In game you need face book, password, this user manual. You also need a computer
 
 You will need basic gaming or program using skills. Maybe some logic is also useful.
 
+# 3.3 Required starting information
+
+You need to how to use internet in computer or in mobile phone.
+
+# 3.4 Basic skilss of using
+
+You need mouse in this program.
+
+
+
 
