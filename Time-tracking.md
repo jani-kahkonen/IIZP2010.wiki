@@ -28,7 +28,9 @@
 | S7 | 50 h | Game (Javascript) |
 | S8 | 15 h | Game menu/login (PHP) |
 | S9 | 10 h | Game database (SQL) |
-| Total hours | 102/100 h | Approximate total time 100 h |
+| S10 | 5 h | Score database (SQL) |
+| S11 | 0 h |  |
+| Total hours | 107/100 h | Approximate total time 100 h |
 
 ## Mikko Tella
 
