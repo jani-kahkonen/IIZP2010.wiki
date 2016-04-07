@@ -58,9 +58,9 @@
 | S1 | 2 h | translated quality assurance |
 | S2 | 2 h | part of communication plan translated |
 | S3 | 2 h | user story |
-| S4 | 2 h | risk managament plan
-|  |  |  |
-| Total hours | 8/100 h | Approximate total time 100 h |
+| S4 | 3 h | risk managament plan
+| S8 | 8 h | user manual |
+| Total hours | 17/100 h | Approximate total time 100 h |
 
 ## Toni Pajukanta
 
