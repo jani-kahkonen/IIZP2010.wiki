@@ -50,7 +50,7 @@
 |  |  |  |
 |  |  |  |
 |  |  |  |
-| Total hours | 40/100 h | Approximate total time 100 h |
+| Total hours | 46/100 h | Approximate total time 100 h |
 
 ## Simo Salonen
 
