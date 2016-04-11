@@ -41,6 +41,7 @@
 | S3 | 2h | E-mail to testers |
 | S4 | 2h | Finalizing the communications plan |
 | S5 | 2h | Group roles |
+| S6 | 6h | Project Contract |
 | S8 | 2h | Planning |
 | S9 | 5h | CSS study, Group meeting notice written |
 | S10 | 5h | Test plan written |
