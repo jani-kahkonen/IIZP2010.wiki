@@ -40,15 +40,15 @@ The progress bar on the lower part of the screen shows how much time the user ha
 
 ## 3 SCREENS
 
-1. To move the <b>lower 1</b> click on the green box
+To move the <b>lower 1</b> click on the green box
 
 ![](http://student.labranet.jamk.fi/~H9096/IZP2010/manual1.jpg)
 
-2. To move the selected piece in place of the <b>upper 2</b>, click on the red box
+To move the selected piece in place of the <b>upper 2</b>, click on the red box
 
 ![](http://student.labranet.jamk.fi/~H9096/IZP2010/manual2.jpg)
 
-3. Now the 1's and 2's are aligned
+Now the 1's and 2's are aligned
 
 ![](http://student.labranet.jamk.fi/~H9096/IZP2010/manual3.jpg)
 
