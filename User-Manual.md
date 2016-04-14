@@ -1,50 +1,40 @@
-# 1 INTRODUCTION
+# USER MANUAL
 
-This is version 1.0.
+Version 1.0
 
-# 1.1 Purpose
+## 1 INTRODUCTION
 
-In this game you will learn different medicines. It will help you remember properties of medicines. There is different degrees of difficulty.
+Welcome to play Drug ID browser game. The purpose of this game is first and foremost to be educational.
 
-# 1.2 Users
+### 1.1 Users
 
-This student game is meant for example to nurses, doctors, apothecary, pharmacist and other students.
+This game is mainly meant for nursing students to help them learn about different drugs and their components.
 
-# 1.3 Portability
+### 1.2 Accessibility
 
-Game should work in computers and mobile phones. Face book is also required.
+Drug ID game doesn't require the user to install anything on their devices. To access the game the user needs a device that is connected to the internet and has some kind of browser. Drug ID game also requires the user to have a Facebook account. 
 
-# 1.4 Instructions outline
+## 2 HOW TO PLAY
 
-In Chapter 2 there is initialization. Chapter 3 is recommend for beginners. Chapter 4 is for professional users. In chapter 5 there is bugs and shortage. In chapter 6 there is troubleshooting. In chapter 7 there is extra information. In chapter 8 there is glossary.
+### 2.1 Login
 
-#  2 INSTALLATION, INTRODUCTION AND UNINSTALLATION
+Before accessing the game the user has to login with their Facebook account. After successfully logging in the game menu opens automatically.
 
-To start game you need to make password and use it. This game works int internet, so you don't have to install or uninstall it. It doesn't also take any hard disk space.
+### 2.2 Menu
 
-# 3 STARTING OF USING
+The main menu screen lets the user start a new game, view high scores, read the in game instructions and logout from the game.
 
-# 3.1 Required material
+### 2.3 Starting a new game
 
-In game you need face book, password, this user manual. You also need a computer or a mobile phone.
+To start a new game, press the <b>play game</b> button. After choosing to start a new game the user has to choose the difficulty level they wish to play the game. There are three different difficulty levels.
 
-# 3.2 Required starting information
+After choosing the difficulty level the game starts.
 
-You will need basic gaming or program using skills. Maybe some logic is also useful.
+### 2.4 Playing the game
 
-# 3.3 Required starting information
+The user has to swap pieces of information about different drugs into horizontal lines matching the same drug.
 
-You need to how to use internet in computer or in mobile phone.
-
-# 3.4 Basic skills of using
-
-You need mouse in this program.
-
-# Using system
-
-First you have to log in to game in facebook. In main menu you can choose new game or highscores or logout.
-Finally, there is most important think, game itself. There is four green block vertically. Two medicine and two brand. You must put one medicine to touch its own brand. You can change place of two blocks, by clicking both of them. There is about 30 second time. Sometimes combination is already right and only one click is needed. Then you can choose to continue or exit to main menu. If you answer is right you get one score. You can click many time to find right combination. Blocks will flash light green, when you click them.
-
+To swap pieces the user first clicks on the piece they want to move. When that piece is selected the user clicks on the spot they want to move the selected piece into. The progress bar on the lower part of the screen shows how much time the user has left to in the round. If the progress bar is filled, time is up and the game is over.
 
 
 
