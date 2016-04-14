@@ -36,6 +36,20 @@ The user has to swap pieces of information about different drugs into horizontal
 
 To swap pieces the user first clicks on the piece they want to move. When that piece is selected the user clicks on the spot they want to move the selected piece into. The progress bar on the lower part of the screen shows how much time the user has left to in the round. If the progress bar is filled, time is up and the game is over.
 
+## 3 SCREENS
+
+1. To move the <b>lower 1</b> click on the green box
+
+![](http://student.labranet.jamk.fi/~H9096/IZP2010/manual1.JPEG)
+
+2. To move the selected piece in place of the <b>upper 2</b>, click on the red box
+
+![](http://student.labranet.jamk.fi/~H9096/IZP2010/manual2.JPEG)
+
+3. Now the 1's and 2's are aligned
+
+![](http://student.labranet.jamk.fi/~H9096/IZP2010/manual3.JPEG)
+
 
 
 
