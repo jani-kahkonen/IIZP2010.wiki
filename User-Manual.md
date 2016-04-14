@@ -40,11 +40,11 @@ To swap pieces the user first clicks on the piece they want to move. When that p
 
 1. To move the <b>lower 1</b> click on the green box
 
-![](http://student.labranet.jamk.fi/~H9096/IZP2010/manual1.JPEG)
+![](http://student.labranet.jamk.fi/~H9096/IZP2010/manual1.jpg)
 
 2. To move the selected piece in place of the <b>upper 2</b>, click on the red box
 
-![](http://student.labranet.jamk.fi/~H9096/IZP2010/manual2.JPEG)
+![](http://student.labranet.jamk.fi/~H9096/IZP2010/manual2.jpg)
 
 3. Now the 1's and 2's are aligned
 
