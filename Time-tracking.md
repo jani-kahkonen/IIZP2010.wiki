@@ -69,12 +69,16 @@
 | Sprint | Time | Assignments |
 |:----:|:----:|:----:|
 |S1 | 3h | Translated 3rd chapter of project plan and risk management plan |
-| S2 | 2h | Planning |
-| S3 | 2h | Translating Project Contract  |
-| S4 | 2h | Translation of the Project Contract Finished  |
+| S2 | 4h | Planning |
+| S3 | 3h | Translating Project Contract  |
+| S4 | 3h | Translation of the Project Contract Finished  |
 | S5 | 4h | Meeting with database handlers and group talk |
 | S6 | 6h | Project Contract |
-| S8 | 3h | Handling Database |
-| S9 | 3h | Editing CSS files |
-| Total hours | 25/100 h | Approximate total time 100 h |
+| S8 | 7h | Handling Database |
+| S9 | 4h | Editing CSS files |
+| S10 | 5h | Editing CSS files |
+| S11 | 5h | Editing CSS files |
+| S12 | 6h | Testing CSS Files |
+| S13 | 5h | Preparing for the tests |
+| Total hours | 52/100 h | Approximate total time 100 h |
 
