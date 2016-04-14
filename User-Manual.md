@@ -34,7 +34,9 @@ After choosing the difficulty level the game starts.
 
 The user has to swap pieces of information about different drugs into horizontal lines matching the same drug.
 
-To swap pieces the user first clicks on the piece they want to move. When that piece is selected the user clicks on the spot they want to move the selected piece into. The progress bar on the lower part of the screen shows how much time the user has left to in the round. If the progress bar is filled, time is up and the game is over.
+To swap pieces the user first clicks on the piece they want to move. When that piece is selected the user clicks on the spot they want to move the selected piece into. When the user gets the pieces in the correct order the round is over and the user can either advance to the next round or return to main menu. 
+
+The progress bar on the lower part of the screen shows how much time the user has left to in the round. If the progress bar is filled, time is up and the game is over.
 
 ## 3 SCREENS
 
