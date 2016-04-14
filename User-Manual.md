@@ -48,7 +48,7 @@ To swap pieces the user first clicks on the piece they want to move. When that p
 
 3. Now the 1's and 2's are aligned
 
-![](http://student.labranet.jamk.fi/~H9096/IZP2010/manual3.PNG)
+![](http://student.labranet.jamk.fi/~H9096/IZP2010/manual3.jpg)
 
 
 
