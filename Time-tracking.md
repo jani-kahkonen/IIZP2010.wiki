@@ -50,10 +50,8 @@
 | S10 | 5h | Test plan written |
 | S12 | 5h | Testing, Documentation |
 | S13 | 10h | Testing, Documentation, e-mails |
-|  |  |  |
-|  |  |  |
-|  |  |  |
-| Total hours | 46/100 h | Approximate total time 100 h |
+| s14 | 4h | Finalizing |
+| Total hours | 50/100 h | Approximate total time 100 h |
 
 ## Simo Salonen
 
