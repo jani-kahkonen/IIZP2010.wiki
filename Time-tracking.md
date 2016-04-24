@@ -13,7 +13,10 @@
 | S9 | 8 h | Making the meeting presentation, testing |
 | S10 | 8 h | Presentation, meeting |
 | S11 | 4 h | Documentation, testing |
-| Total hours | 65/100 h | Approximate total time 100 h |
+| S12 | 2 h | Testing with the client |
+| S13 | 4 h | Documentation, testing |
+| S14 | 5 h | Documentation, testing |
+| Total hours | 76/100 h | Approximate total time 100 h |
 
 ## Jani Kähkönen
 
@@ -81,4 +84,3 @@
 | S12 | 6h | Testing CSS Files |
 | S13 | 5h | Preparing for the tests |
 | Total hours | 52/100 h | Approximate total time 100 h |
-
