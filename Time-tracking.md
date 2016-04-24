@@ -28,12 +28,15 @@
 | S4 | 4 h | MockUp designing |
 | S5 | 8 h | MockUp presentation, fixing documentations |
 | S6 | 6 h | Project contract |
-| S7 | 50 h | Game (Javascript) |
+| S7 | 50 h | Game (JS) |
 | S8 | 15 h | Game menu/login (PHP) |
 | S9 | 10 h | Game database (SQL) |
 | S10 | 5 h | Score database (SQL) |
-| S11 | 0 h |  |
-| Total hours | 107/100 h | Approximate total time 100 h |
+| S11 | 0 h | - |
+| S12 | 2 h | Testing with the client |
+| S13 | 5 h | User interface improvements (CSS) |
+| S14 | 5 h | User interface improvements (CSS) |
+| Total hours | 119/100 h | Approximate total time 100 h |
 
 ## Mikko Tella
 
