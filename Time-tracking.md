@@ -84,4 +84,5 @@
 | S11 | 5h | Editing CSS files |
 | S12 | 6h | Testing CSS Files |
 | S13 | 5h | Preparing for the tests |
-| Total hours | 52/100 h | Approximate total time 100 h |
+| S14 | 10h | Quality checks |
+| Total hours | 62/100 h | Approximate total time 100 h |
