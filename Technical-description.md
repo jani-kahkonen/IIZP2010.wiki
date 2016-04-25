@@ -22,16 +22,12 @@ The game uses a database which is made using SQL. This language was chosen becau
 
 Facebook login service
 
-## General software architecture
-
-  * Services
   
 
 ## Interfaces
 
   * User interface - User types in their Facebook login information to login to the game. Rest of the games functions are accessed using a mouse when played on a computer or a touchscreen when played on a mobile device. Different menus open when the user clicks on them. In the game mode the user swaps pieces of information by first clicking on the piece they want to move and then click on the other piece they want to swap it with.
-  * Software interface - the languages and codes that the applications use to communicate with each other and with the hardware.
-  * [Example](https://virkailija.opintopolku.fi/koodisto-service/swagger/index.html)
+
 
 
 
